@@ -168,7 +168,7 @@
     </message>
     <message>
         <location filename="../rust_strings.h" line="8"/>
-        <source>%1. Open NectarLink to allow or deny it.</source>
+        <source>%1. Open Orbimy Connect to allow or deny it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -344,7 +344,7 @@
     <message>
         <location filename="../../qml/components/AgentsSection.qml" line="105"/>
         <location filename="../../qml/components/AgentsSection.qml" line="110"/>
-        <source>Let AI agents use NectarLink</source>
+        <source>Let AI agents use Orbimy Connect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -354,7 +354,7 @@
     </message>
     <message>
         <location filename="../../qml/components/AgentsSection.qml" line="108"/>
-        <source>AI assistants on this PC can read and act through NectarLink, with your approval.</source>
+        <source>AI assistants on this PC can read and act through Orbimy Connect, with your approval.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -616,27 +616,27 @@
     </message>
     <message>
         <location filename="../rust_strings.h" line="30"/>
-        <source>NectarLink · %1</source>
+        <source>Orbimy Connect · %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="31"/>
-        <source>NectarLink · %1 devices connected</source>
+        <source>Orbimy Connect · %1 devices connected</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="32"/>
-        <source>NectarLink · 1 device connected</source>
+        <source>Orbimy Connect · 1 device connected</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="33"/>
-        <source>NectarLink · no devices paired</source>
+        <source>Orbimy Connect · no devices paired</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="34"/>
-        <source>NectarLink · not connected</source>
+        <source>Orbimy Connect · not connected</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -646,7 +646,7 @@
     </message>
     <message>
         <location filename="../rust_strings.h" line="38"/>
-        <source>Open NectarLink</source>
+        <source>Open Orbimy Connect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -661,7 +661,7 @@
     </message>
     <message>
         <location filename="../rust_strings.h" line="41"/>
-        <source>Quit NectarLink</source>
+        <source>Quit Orbimy Connect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -761,7 +761,7 @@
     </message>
     <message>
         <location filename="../rust_strings.h" line="26"/>
-        <source>Installing. NectarLink reopens by itself.</source>
+        <source>Installing. Orbimy Connect reopens by itself.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -894,7 +894,7 @@
     </message>
     <message>
         <location filename="../rust_strings.h" line="80"/>
-        <source>The phone needs %1, so NectarLink leaves it as it is.</source>
+        <source>The phone needs %1, so Orbimy Connect leaves it as it is.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -957,7 +957,7 @@
     </message>
     <message>
         <location filename="../../qml/pages/AppsPage.qml" line="81"/>
-        <source>Set up Wireless debugging in NectarLink on the phone to open its apps here.</source>
+        <source>Set up Wireless debugging in Orbimy Connect on the phone to open its apps here.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -1148,7 +1148,7 @@
     </message>
     <message>
         <location filename="../../qml/pages/AppsPage.qml" line="80"/>
-        <source>Opening apps in windows needs Elevated running on the phone. Set it up in NectarLink on the phone, or plug the phone into this PC with USB debugging on. A cable also needs adb on this PC: Settings › Install on a phone gets it.</source>
+        <source>Opening apps in windows needs Elevated running on the phone. Set it up in Orbimy Connect on the phone, or plug the phone into this PC with USB debugging on. A cable also needs adb on this PC: Settings › Install on a phone gets it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -1389,7 +1389,7 @@
     </message>
     <message>
         <location filename="../../qml/components/CallAudioTestCard.qml" line="181"/>
-        <source>This PC only: the phone&apos;s NectarLink doesn&apos;t offer this test (update it, or check that calls through this PC are on for it). It records 5 seconds, then plays them back.</source>
+        <source>This PC only: the phone&apos;s Orbimy Connect doesn&apos;t offer this test (update it, or check that calls through this PC are on for it). It records 5 seconds, then plays them back.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -1728,7 +1728,7 @@
     </message>
     <message>
         <location filename="../rust_strings.h" line="117"/>
-        <source>This phone doesn&apos;t let NectarLink reach its calls&apos; sound.</source>
+        <source>This phone doesn&apos;t let Orbimy Connect reach its calls&apos; sound.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -1738,12 +1738,12 @@
     </message>
     <message>
         <location filename="../rust_strings.h" line="120"/>
-        <source>Windows keeps NectarLink off the microphone. Turn on Settings › Privacy &amp; security › Microphone › Let desktop apps access your microphone, then try again.</source>
+        <source>Windows keeps Orbimy Connect off the microphone. Turn on Settings › Privacy &amp; security › Microphone › Let desktop apps access your microphone, then try again.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="121"/>
-        <source>macOS keeps NectarLink off the microphone. Turn on System Settings › Privacy &amp; Security › Microphone › NectarLink, then try again.</source>
+        <source>macOS keeps Orbimy Connect off the microphone. Turn on System Settings › Privacy &amp; Security › Microphone › Orbimy Connect, then try again.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -1818,7 +1818,7 @@
     </message>
     <message>
         <location filename="../rust_strings.h" line="115"/>
-        <source>The phone doesn&apos;t place calls for this PC. Allow it in the NectarLink app on the phone.</source>
+        <source>The phone doesn&apos;t place calls for this PC. Allow it in the Orbimy Connect app on the phone.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -2130,7 +2130,7 @@
     </message>
     <message>
         <location filename="../../qml/CameraWindow.qml" line="35"/>
-        <source>Phone camera · NectarLink</source>
+        <source>Phone camera · Orbimy Connect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -2244,7 +2244,7 @@
     </message>
     <message>
         <location filename="../rust_strings.h" line="129"/>
-        <source>Update NectarLink on the device to chat.</source>
+        <source>Update Orbimy Connect on the device to chat.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -2328,7 +2328,7 @@
     </message>
     <message>
         <location filename="../../qml/pages/ChatPage.qml" line="22"/>
-        <source>Update NectarLink on %1 to chat</source>
+        <source>Update Orbimy Connect on %1 to chat</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -2499,7 +2499,7 @@
     </message>
     <message>
         <location filename="../rust_strings.h" line="141"/>
-        <source>Update NectarLink on %1 to send it images.</source>
+        <source>Update Orbimy Connect on %1 to send it images.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -2656,17 +2656,17 @@
     </message>
     <message>
         <location filename="../../qml/components/CloseChoiceRow.qml" line="21"/>
-        <source>Your desktop has no system tray, so closing the window quits NectarLink.</source>
+        <source>Your desktop has no system tray, so closing the window quits Orbimy Connect.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../qml/components/CloseChoiceRow.qml" line="22"/>
-        <source>Keep NectarLink running in the menu bar, or quit it.</source>
+        <source>Keep Orbimy Connect running in the menu bar, or quit it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../qml/components/CloseChoiceRow.qml" line="23"/>
-        <source>Keep NectarLink running in the tray, or quit it.</source>
+        <source>Keep Orbimy Connect running in the tray, or quit it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -2944,7 +2944,7 @@
     </message>
     <message>
         <location filename="../rust_strings.h" line="229"/>
-        <source>Opened Recordings folder. Start a voice note in NectarLink on %1 to send it here.</source>
+        <source>Opened Recordings folder. Start a voice note in Orbimy Connect on %1 to send it here.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -3119,7 +3119,7 @@
     </message>
     <message>
         <location filename="../rust_strings.h" line="279"/>
-        <source>Stream %1&apos;s camera into the NectarLink virtual webcam</source>
+        <source>Stream %1&apos;s camera into the Orbimy Connect virtual webcam</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -3529,7 +3529,7 @@
     </message>
     <message>
         <location filename="../rust_strings.h" line="238"/>
-        <source>Quit NectarLink</source>
+        <source>Quit Orbimy Connect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -3665,12 +3665,12 @@
     </message>
     <message>
         <location filename="../rust_strings.h" line="328"/>
-        <source>“%1” is no longer open, so NectarLink didn’t paste automatically. Switch to the window where you want your photo from %2 and click Paste into active window, or press Ctrl+V anywhere.</source>
+        <source>“%1” is no longer open, so Orbimy Connect didn’t paste automatically. Switch to the window where you want your photo from %2 and click Paste into active window, or press Ctrl+V anywhere.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="329"/>
-        <source>“%1” is no longer open, so NectarLink didn’t paste automatically. Switch to the window where you want your scanned document from %2 and click Paste into active window, or press Ctrl+V anywhere.</source>
+        <source>“%1” is no longer open, so Orbimy Connect didn’t paste automatically. Switch to the window where you want your scanned document from %2 and click Paste into active window, or press Ctrl+V anywhere.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -3691,12 +3691,12 @@
     </message>
     <message>
         <location filename="../../qml/components/CrashCard.qml" line="54"/>
-        <source>NectarLink closed unexpectedly</source>
+        <source>Orbimy Connect closed unexpectedly</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../qml/components/CrashCard.qml" line="63"/>
-        <source>This crash is fixed in NectarLink %1. Update to get the fix.</source>
+        <source>This crash is fixed in Orbimy Connect %1. Update to get the fix.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -3706,7 +3706,7 @@
     </message>
     <message>
         <location filename="../../qml/components/CrashCard.qml" line="66"/>
-        <source>A crash report helps fix it. It becomes a public issue on GitHub, with where in NectarLink it happened, your devices&apos; versions, systems and models, their checks and how features have been doing.</source>
+        <source>A crash report helps fix it. It becomes a public issue on GitHub, with where in Orbimy Connect it happened, your devices&apos; versions, systems and models, their checks and how features have been doing.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -4595,7 +4595,7 @@
     <name>DiscordPresence</name>
     <message>
         <location filename="../rust_strings.h" line="371"/>
-        <source>via NectarLink</source>
+        <source>via Orbimy Connect</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -4639,12 +4639,12 @@
     <name>Doctor</name>
     <message>
         <location filename="../rust_strings.h" line="373"/>
-        <source>%1 Open NectarLink on the phone and keep both on the same network. If the phone asks to run in the background, allow it.</source>
+        <source>%1 Open Orbimy Connect on the phone and keep both on the same network. If the phone asks to run in the background, allow it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="374"/>
-        <source>%1 announces itself at %2, which isn&apos;t in a private range such as 192.168.x.x. NectarLink connects on such a network once both apps are up to date. Until then, turn on Connect over mobile data on both, or connect with a USB cable.</source>
+        <source>%1 announces itself at %2, which isn&apos;t in a private range such as 192.168.x.x. Orbimy Connect connects on such a network once both apps are up to date. Until then, turn on Connect over mobile data on both, or connect with a USB cable.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -4714,7 +4714,7 @@
     </message>
     <message>
         <location filename="../rust_strings.h" line="389"/>
-        <source>A firewall rule blocks incoming NectarLink connections. Allow it, and your phone can connect.</source>
+        <source>A firewall rule blocks incoming Orbimy Connect connections. Allow it, and your phone can connect.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -4794,22 +4794,22 @@
     </message>
     <message>
         <location filename="../rust_strings.h" line="406"/>
-        <source>NectarLink can&apos;t show its icon in the top bar</source>
+        <source>Orbimy Connect can&apos;t show its icon in the top bar</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="407"/>
-        <source>NectarLink is in the top bar</source>
+        <source>Orbimy Connect is in the top bar</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="408"/>
-        <source>NectarLink isn&apos;t allowed through Windows Firewall</source>
+        <source>Orbimy Connect isn&apos;t allowed through Windows Firewall</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="409"/>
-        <source>NectarLink isn&apos;t allowed through the firewall</source>
+        <source>Orbimy Connect isn&apos;t allowed through the firewall</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -4834,27 +4834,27 @@
     </message>
     <message>
         <location filename="../rust_strings.h" line="414"/>
-        <source>On Huawei / Honor: open Settings → Battery → App launch, turn off Manage automatically for NectarLink, and keep Auto-launch, Secondary launch, and Run in background on.</source>
+        <source>On Huawei / Honor: open Settings → Battery → App launch, turn off Manage automatically for Orbimy Connect, and keep Auto-launch, Secondary launch, and Run in background on.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="415"/>
-        <source>On OnePlus / OxygenOS: open Settings → Apps → App management → NectarLink → Battery usage and turn on Allow background activity and Allow auto-launch.</source>
+        <source>On OnePlus / OxygenOS: open Settings → Apps → App management → Orbimy Connect → Battery usage and turn on Allow background activity and Allow auto-launch.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="416"/>
-        <source>On Oppo / Realme: open Settings → Apps → App management → NectarLink → Battery usage and turn on Allow background activity and Allow auto-launch.</source>
+        <source>On Oppo / Realme: open Settings → Apps → App management → Orbimy Connect → Battery usage and turn on Allow background activity and Allow auto-launch.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="417"/>
-        <source>On Pixel: open Settings → Apps → See all apps → NectarLink → App battery usage, tap Allow background usage, and choose Unrestricted.</source>
+        <source>On Pixel: open Settings → Apps → See all apps → Orbimy Connect → App battery usage, tap Allow background usage, and choose Unrestricted.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="418"/>
-        <source>On Samsung: open Settings → Apps → NectarLink → Battery and choose Unrestricted, then in Device care → Battery → Background usage limits make sure NectarLink is never put to sleep.</source>
+        <source>On Samsung: open Settings → Apps → Orbimy Connect → Battery and choose Unrestricted, then in Device care → Battery → Background usage limits make sure Orbimy Connect is never put to sleep.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -4864,12 +4864,12 @@
     </message>
     <message>
         <location filename="../rust_strings.h" line="420"/>
-        <source>On Vivo / OriginOS / Funtouch: open Settings → Battery → Background power consumption management → NectarLink and choose Unrestricted, and allow Autostart.</source>
+        <source>On Vivo / OriginOS / Funtouch: open Settings → Battery → Background power consumption management → Orbimy Connect and choose Unrestricted, and allow Autostart.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="421"/>
-        <source>On Xiaomi / HyperOS / MIUI: open Settings → Apps → Manage apps → NectarLink, turn on Autostart, and set Battery saver to No restrictions.</source>
+        <source>On Xiaomi / HyperOS / MIUI: open Settings → Apps → Manage apps → Orbimy Connect, turn on Autostart, and set Battery saver to No restrictions.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -4919,7 +4919,7 @@
     </message>
     <message>
         <location filename="../rust_strings.h" line="433"/>
-        <source>Phones on a USB cable connect through adb. NectarLink starts it every minute or so; start it now if a phone on a cable isn&apos;t showing up.</source>
+        <source>Phones on a USB cable connect through adb. Orbimy Connect starts it every minute or so; start it now if a phone on a cable isn&apos;t showing up.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -4959,12 +4959,12 @@
     </message>
     <message>
         <location filename="../rust_strings.h" line="441"/>
-        <source>Testing the speed needs a newer NectarLink on %1</source>
+        <source>Testing the speed needs a newer Orbimy Connect on %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="442"/>
-        <source>The firewall blocks NectarLink</source>
+        <source>The firewall blocks Orbimy Connect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -5004,7 +5004,7 @@
     </message>
     <message>
         <location filename="../rust_strings.h" line="450"/>
-        <source>This PC reaches %1, but reconnecting to this PC is off on it. On the phone, open NectarLink and tap Reconnect for this PC.</source>
+        <source>This PC reaches %1, but reconnecting to this PC is off on it. On the phone, open Orbimy Connect and tap Reconnect for this PC.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -5019,7 +5019,7 @@
     </message>
     <message>
         <location filename="../rust_strings.h" line="453"/>
-        <source>To connect over a cable, NectarLink can get Android&apos;s USB tools from Google for you, and the phone needs USB debugging on. Wi-Fi works without them.</source>
+        <source>To connect over a cable, Orbimy Connect can get Android&apos;s USB tools from Google for you, and the phone needs USB debugging on. Wi-Fi works without them.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -5034,7 +5034,7 @@
     </message>
     <message>
         <location filename="../rust_strings.h" line="456"/>
-        <source>Windows Firewall blocks NectarLink</source>
+        <source>Windows Firewall blocks Orbimy Connect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -5225,7 +5225,7 @@
     <name>EdgeDropWindow</name>
     <message>
         <location filename="../../qml/EdgeDropWindow.qml" line="16"/>
-        <source>NectarLink Drop</source>
+        <source>Orbimy Connect Drop</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -5321,7 +5321,7 @@
     </message>
     <message>
         <location filename="../../qml/components/FeatureDeviceCards.qml" line="143"/>
-        <source>Open NectarLink on %1 to allow it.</source>
+        <source>Open Orbimy Connect on %1 to allow it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -5492,7 +5492,7 @@
     </message>
     <message>
         <location filename="../../qml/pages/FeaturesGuidePage.qml" line="598"/>
-        <source>Every feature in NectarLink, what it needs, and where to find it.</source>
+        <source>Every feature in Orbimy Connect, what it needs, and where to find it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -5782,7 +5782,7 @@
     </message>
     <message>
         <location filename="../../qml/pages/FeaturesGuidePage.qml" line="262"/>
-        <source>Use your phone camera as the NectarLink Virtual Camera in Zoom, Teams, Meet, and OBS.</source>
+        <source>Use your phone camera as the Orbimy Connect Virtual Camera in Zoom, Teams, Meet, and OBS.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -6131,7 +6131,7 @@
     <name>FirstCloseSheet</name>
     <message>
         <location filename="../../qml/components/FirstCloseSheet.qml" line="38"/>
-        <source>Keep NectarLink running in the tray?</source>
+        <source>Keep Orbimy Connect running in the tray?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -6197,10 +6197,10 @@
     <name>Guide</name>
     <message>
         <location filename="../rust_strings.h" line="486"/>
-        <source>1. Install NectarLink on your PC (Windows, Mac or Linux) and your Android phone (Android 8.0 or newer).
+        <source>1. Install Orbimy Connect on your PC (Windows, Mac or Linux) and your Android phone (Android 8.0 or newer).
 2. Connect both devices to the same Wi-Fi network, or plug your phone into your PC with a USB cable.
 3. Open the Pair step in the setup walkthrough, or click + (Pair a new device) at the bottom of the left rail.
-4. Scan the QR code from the NectarLink Android app, or select your phone from the nearby devices list and confirm that the 6-digit code matches on both screens.
+4. Scan the QR code from the Orbimy Connect Android app, or select your phone from the nearby devices list and confirm that the 6-digit code matches on both screens.
 5. Choose which features to share for that phone and grant only the Android permissions you want to use.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6274,9 +6274,9 @@
         <source>If your phone and PC do not see each other:
 
 1. Open Connection Doctor from Settings › Connection &amp; About or the Command Palette.
-2. Check that your Wi-Fi network profile in Windows is set to Private rather than Public, or click Fix in Connection Doctor to allow NectarLink through Windows Firewall.
+2. Check that your Wi-Fi network profile in Windows is set to Private rather than Public, or click Fix in Connection Doctor to allow Orbimy Connect through Windows Firewall.
 3. Verify that both devices are on the same subnet and that guest Wi-Fi client isolation is turned off on your router.
-4. You can also connect over a USB cable with USB debugging enabled; NectarLink automatically sets up a local tunnel.</source>
+4. You can also connect over a USB cable with USB debugging enabled; Orbimy Connect automatically sets up a local tunnel.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -6313,7 +6313,7 @@ Sensitive capabilities such as Share PC folders, Remote input, and Reverse PC sc
     </message>
     <message>
         <location filename="../rust_strings.h" line="506"/>
-        <source>Most NectarLink features work in Standard mode with regular Android permissions. Two optional modes unlock deeper system integration:
+        <source>Most Orbimy Connect features work in Standard mode with regular Android permissions. Two optional modes unlock deeper system integration:
 
 Elevated mode (Wireless debugging or root)
 - Captures the phone screen without showing the Android cast confirmation prompt every time.
@@ -6322,7 +6322,7 @@ Elevated mode (Wireless debugging or root)
 
 Assist mode (Android Accessibility Service)
 - Injects mouse clicks, scrolling, and touch gestures when you control your phone from your PC.
-- NectarLink never reads screen text or logs keystrokes through the Accessibility service.</source>
+- Orbimy Connect never reads screen text or logs keystrokes through the Accessibility service.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -6332,7 +6332,7 @@ Assist mode (Android Accessibility Service)
     </message>
     <message>
         <location filename="../rust_strings.h" line="508"/>
-        <source>NectarLink links your Android phone and your PC directly on your local network or over a USB cable.
+        <source>Orbimy Connect links your Android phone and your PC directly on your local network or over a USB cable.
 
 How it works
 - Devices discover each other over local Wi-Fi (mDNS) or USB (ADB reverse tunnel) and connect over QUIC (TLS 1.3).
@@ -6347,7 +6347,7 @@ Capability tiers on Android
     </message>
     <message>
         <location filename="../rust_strings.h" line="509"/>
-        <source>NectarLink never asks for every permission up front. Each feature works independently:
+        <source>Orbimy Connect never asks for every permission up front. Each feature works independently:
 
 - Notification Access: Required only if you want phone notifications, inline replies, and notification-backed chat threads on your PC.
 - SMS and Contacts: Required only if you want to read and send SMS/MMS messages or look up contact names on your PC.
@@ -6358,7 +6358,7 @@ Capability tiers on Android
     </message>
     <message>
         <location filename="../rust_strings.h" line="510"/>
-        <source>NectarLink overview</source>
+        <source>Orbimy Connect overview</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -6500,7 +6500,7 @@ What it needs
     <message>
         <location filename="../rust_strings.h" line="532"/>
         <source>What it does
-Exposes an opt-in localhost HTTP/JSON and Server-Sent Events API on 127.0.0.1 (default port 53320) protected by a bearer token so scripts, CLI tools, and Stream Deck plugins can trigger NectarLink actions.
+Exposes an opt-in localhost HTTP/JSON and Server-Sent Events API on 127.0.0.1 (default port 53320) protected by a bearer token so scripts, CLI tools, and Stream Deck plugins can trigger Orbimy Connect actions.
 
 Where to find it
 - Settings › Connection &amp; About › Local automation API.
@@ -6599,7 +6599,7 @@ Where to find it
 - Settings › General › Copy one-time codes.
 
 What it needs
-- Notification Access permission enabled for NectarLink on your Android phone.
+- Notification Access permission enabled for Orbimy Connect on your Android phone.
 - The per-device Notifications toggle enabled on your PC.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6609,7 +6609,7 @@ What it needs
 Opens a keyboard-first search bar over actions, contacts, message threads, mirrorable apps, phone quick toggles, clipboard history, and navigation pages.
 
 Where to find it
-- Global hotkey Ctrl+Alt+Space (or Ctrl+K inside the NectarLink window).
+- Global hotkey Ctrl+Alt+Space (or Ctrl+K inside the Orbimy Connect window).
 - Commands in the top bar.
 
 What it needs
@@ -6671,7 +6671,7 @@ What it needs
     <message>
         <location filename="../rust_strings.h" line="545"/>
         <source>What it does
-Sends files, folders, links, and text between your phone and PC at local network speed. If your phone is offline when you send, NectarLink places the item in the Waiting to send queue and delivers it automatically as soon as your phone reconnects.
+Sends files, folders, links, and text between your phone and PC at local network speed. If your phone is offline when you send, Orbimy Connect places the item in the Waiting to send queue and delivers it automatically as soon as your phone reconnects.
 
 Where to find it
 - Home › Send files button, drag-and-drop anywhere on the window, Waiting to send card, and Transfers list.
@@ -6704,7 +6704,7 @@ Where to find it
 
 What it needs
 - Automatic PC-to-phone clipboard send works whenever your phone is connected.
-- Background phone-to-PC clipboard sync on Android 10+ uses notifications, the NectarLink quick tile, or Elevated mode.</source>
+- Background phone-to-PC clipboard sync on Android 10+ uses notifications, the Orbimy Connect quick tile, or Elevated mode.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -6740,7 +6740,7 @@ What it needs
 Streams your PC&apos;s screen to your phone so you can view your desktop from across the room and use your phone as a trackpad or laser pointer.
 
 Where to find it
-- Started from the NectarLink app on your phone.
+- Started from the Orbimy Connect app on your phone.
 - Settings › Devices › Share PC screen to phone.
 
 What it needs
@@ -6750,7 +6750,7 @@ What it needs
     <message>
         <location filename="../rust_strings.h" line="551"/>
         <source>What it does
-Streams your phone camera into the NectarLink Virtual Camera on Windows so Zoom, Teams, Meet, Discord, and OBS can use your phone&apos;s rear or front camera at up to 4K.
+Streams your phone camera into the Orbimy Connect Virtual Camera on Windows so Zoom, Teams, Meet, Discord, and OBS can use your phone&apos;s rear or front camera at up to 4K.
 
 Where to find it
 - Home › Phone as webcam.
@@ -8835,7 +8835,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/IslandWindow.qml" line="1050"/>
-        <source>Click to view in NectarLink</source>
+        <source>Click to view in Orbimy Connect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -8898,7 +8898,7 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="564"/>
-        <source>Open the chronological activity feed in NectarLink</source>
+        <source>Open the chronological activity feed in Orbimy Connect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -9131,7 +9131,7 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="610"/>
-        <source>This isn&apos;t a key mapping NectarLink can read.</source>
+        <source>This isn&apos;t a key mapping Orbimy Connect can read.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -9317,7 +9317,7 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="624"/>
-        <source>Update NectarLink on %1.</source>
+        <source>Update Orbimy Connect on %1.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -9390,42 +9390,42 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/components/LockChip.qml" line="58"/>
-        <source>On your phone, open NectarLink › Settings › Power and permissions and tap Allow under Assist.</source>
+        <source>On your phone, open Orbimy Connect › Settings › Power and permissions and tap Allow under Assist.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../qml/components/LockChip.qml" line="60"/>
-        <source>Needs Elevated: set it up in NectarLink › Settings › Power and permissions › Elevated, or connect the phone over USB with USB debugging allowed.</source>
+        <source>Needs Elevated: set it up in Orbimy Connect › Settings › Power and permissions › Elevated, or connect the phone over USB with USB debugging allowed.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../qml/components/LockChip.qml" line="62"/>
-        <source>On your phone, set NectarLink as the default SMS/Caller ID app when prompted.</source>
+        <source>On your phone, set Orbimy Connect as the default SMS/Caller ID app when prompted.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../qml/components/LockChip.qml" line="65"/>
-        <source>On your phone, open NectarLink and allow Notification access.</source>
+        <source>On your phone, open Orbimy Connect and allow Notification access.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../qml/components/LockChip.qml" line="67"/>
-        <source>On your phone, open NectarLink and allow Do Not Disturb access.</source>
+        <source>On your phone, open Orbimy Connect and allow Do Not Disturb access.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../qml/components/LockChip.qml" line="69"/>
-        <source>On your phone, open NectarLink and allow Modify system settings.</source>
+        <source>On your phone, open Orbimy Connect and allow Modify system settings.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../qml/components/LockChip.qml" line="70"/>
-        <source>Open NectarLink on your phone and grant this permission in Settings.</source>
+        <source>Open Orbimy Connect on your phone and grant this permission in Settings.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../qml/components/LockChip.qml" line="72"/>
-        <source>Open Settings › Camera to set up the NectarLink virtual camera add-on.</source>
+        <source>Open Settings › Camera to set up the Orbimy Connect virtual camera add-on.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -9725,7 +9725,7 @@ What it needs
     <name>MediaFlyoutWindow</name>
     <message>
         <location filename="../../qml/MediaFlyoutWindow.qml" line="18"/>
-        <source>NectarLink Now playing</source>
+        <source>Orbimy Connect Now playing</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -9746,7 +9746,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/MediaFlyoutWindow.qml" line="289"/>
-        <source>Open NectarLink</source>
+        <source>Open Orbimy Connect</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -10010,7 +10010,7 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="652"/>
-        <source>The phone doesn&apos;t send texts for this PC. Allow it in the NectarLink app on the phone.</source>
+        <source>The phone doesn&apos;t send texts for this PC. Allow it in the Orbimy Connect app on the phone.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -10020,12 +10020,12 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="657"/>
-        <source>To reply to a group, update NectarLink on the phone.</source>
+        <source>To reply to a group, update Orbimy Connect on the phone.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="658"/>
-        <source>To text a group, update NectarLink on the phone.</source>
+        <source>To text a group, update Orbimy Connect on the phone.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -10263,7 +10263,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/pages/MessagesPage.qml" line="1491"/>
-        <source>Update NectarLink on the phone to text a group</source>
+        <source>Update Orbimy Connect on the phone to text a group</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -10530,7 +10530,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/pages/MessagesPage.qml" line="1903"/>
-        <source>Update NectarLink on the phone to reply to a group</source>
+        <source>Update Orbimy Connect on the phone to reply to a group</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -10657,7 +10657,7 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="675"/>
-        <source>Recording from %1, saved in Downloads/Nectarlink</source>
+        <source>Recording from %1, saved in Downloads/OrbimyConnect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -10672,7 +10672,7 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="679"/>
-        <source>Saved %1 to Downloads/Nectarlink.</source>
+        <source>Saved %1 to Downloads/OrbimyConnect.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -10687,7 +10687,7 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="683"/>
-        <source>Screenshot from %1, saved in Downloads/Nectarlink</source>
+        <source>Screenshot from %1, saved in Downloads/OrbimyConnect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -10707,7 +10707,7 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="687"/>
-        <source>Set up Wireless debugging in NectarLink on the phone to open its apps here.</source>
+        <source>Set up Wireless debugging in Orbimy Connect on the phone to open its apps here.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -10717,7 +10717,7 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="690"/>
-        <source>The app didn&apos;t open on the phone. Try again, or open NectarLink on the phone to check Wireless debugging.</source>
+        <source>The app didn&apos;t open on the phone. Try again, or open Orbimy Connect on the phone to check Wireless debugging.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -10757,7 +10757,7 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="699"/>
-        <source>This phone&apos;s app doesn&apos;t share its screen yet. Update NectarLink on the phone.</source>
+        <source>This phone&apos;s app doesn&apos;t share its screen yet. Update Orbimy Connect on the phone.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -10807,7 +10807,7 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="670"/>
-        <source>On your phone, tap Allow / turn on Control from your PC in NectarLink</source>
+        <source>On your phone, tap Allow / turn on Control from your PC in Orbimy Connect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -10875,7 +10875,7 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="707"/>
-        <source>The phone doesn&apos;t share that with this PC. Allow it in NectarLink on the phone.</source>
+        <source>The phone doesn&apos;t share that with this PC. Allow it in Orbimy Connect on the phone.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -10953,7 +10953,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/components/MirrorDragTray.qml" line="563"/>
-        <source>Share a file with NectarLink from any app on the phone. It shows up here, ready to drag onto your PC.</source>
+        <source>Share a file with Orbimy Connect from any app on the phone. It shows up here, ready to drag onto your PC.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -10968,12 +10968,12 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/components/MirrorDragTray.qml" line="565"/>
-        <source>Photos aren&apos;t shared with this PC. Turn them on for this phone in Settings, and allow them in NectarLink on the phone.</source>
+        <source>Photos aren&apos;t shared with this PC. Turn them on for this phone in Settings, and allow them in Orbimy Connect on the phone.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../qml/components/MirrorDragTray.qml" line="566"/>
-        <source>Allow this PC to browse files in the NectarLink app on the phone, then try again.</source>
+        <source>Allow this PC to browse files in the Orbimy Connect app on the phone, then try again.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -11011,12 +11011,12 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/MirrorWindow.qml" line="112"/>
-        <source>%1 · NectarLink</source>
+        <source>%1 · Orbimy Connect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../qml/MirrorWindow.qml" line="112"/>
-        <source>Phone screen · NectarLink</source>
+        <source>Phone screen · Orbimy Connect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -11287,17 +11287,17 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/MirrorWindow.qml" line="2065"/>
-        <source>%1 runs on HarmonyOS, which doesn&apos;t let NectarLink control its screen. You can still view it.</source>
+        <source>%1 runs on HarmonyOS, which doesn&apos;t let Orbimy Connect control its screen. You can still view it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../qml/MirrorWindow.qml" line="2066"/>
-        <source>This phone runs on HarmonyOS, which doesn&apos;t let NectarLink control its screen. You can still view it.</source>
+        <source>This phone runs on HarmonyOS, which doesn&apos;t let Orbimy Connect control its screen. You can still view it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../qml/MirrorWindow.qml" line="2067"/>
-        <source>To control the phone, turn on Control from your PC in NectarLink&apos;s settings on the phone.</source>
+        <source>To control the phone, turn on Control from your PC in Orbimy Connect&apos;s settings on the phone.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -11832,7 +11832,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/pages/NotificationsPage.qml" line="534"/>
-        <source>Turn on Notification access in NectarLink on your phone to see alerts here.</source>
+        <source>Turn on Notification access in Orbimy Connect on your phone to see alerts here.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -12176,7 +12176,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/pages/PairingPanel.qml" line="118"/>
-        <source>Install NectarLink</source>
+        <source>Install Orbimy Connect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -12209,7 +12209,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/pages/PairingPanel.qml" line="200"/>
-        <source>Open NectarLink on your phone</source>
+        <source>Open Orbimy Connect on your phone</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -12219,7 +12219,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/pages/PairingPanel.qml" line="248"/>
-        <source>On your phone, open NectarLink and choose “Pair nearby”. It shows up here. To pair another PC, open this on that PC too.</source>
+        <source>On your phone, open Orbimy Connect and choose “Pair nearby”. It shows up here. To pair another PC, open this on that PC too.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -12343,7 +12343,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/components/PermissionsSection.qml" line="53"/>
-        <source>Open NectarLink on %1 to allow it.</source>
+        <source>Open Orbimy Connect on %1 to allow it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -12449,7 +12449,7 @@ What it needs
     <message>
         <location filename="../../qml/components/PermissionsSection.qml" line="252"/>
         <location filename="../../qml/components/PermissionsSection.qml" line="287"/>
-        <source>Needs NectarLink in its default folder, Program Files. Reinstall it there to use this; your settings and pairings stay.</source>
+        <source>Needs Orbimy Connect in its default folder, Program Files. Reinstall it there to use this; your settings and pairings stay.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -13188,7 +13188,7 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="768"/>
-        <source>Another build of NectarLink is on this phone</source>
+        <source>Another build of Orbimy Connect is on this phone</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -13228,7 +13228,7 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="776"/>
-        <source>NectarLink needs Android 8.0 or newer.</source>
+        <source>Orbimy Connect needs Android 8.0 or newer.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -13273,7 +13273,7 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="785"/>
-        <source>There&apos;s nothing to install. Open NectarLink on the phone to pair it.</source>
+        <source>There&apos;s nothing to install. Open Orbimy Connect on the phone to pair it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -13286,12 +13286,12 @@ What it needs
     <name>PhoneInstallPane</name>
     <message>
         <location filename="../../qml/components/PhoneInstallPane.qml" line="149"/>
-        <source>Put NectarLink on a phone over USB</source>
+        <source>Put Orbimy Connect on a phone over USB</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../qml/components/PhoneInstallPane.qml" line="157"/>
-        <source>For phones that block installing from a browser, or when a cable is simply easier. NectarLink checks what&apos;s needed and walks you through the rest.</source>
+        <source>For phones that block installing from a browser, or when a cable is simply easier. Orbimy Connect checks what&apos;s needed and walks you through the rest.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -13301,7 +13301,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/components/PhoneInstallPane.qml" line="185"/>
-        <source>USB is turned off for this copy of NectarLink.</source>
+        <source>USB is turned off for this copy of Orbimy Connect.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -13316,17 +13316,17 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/components/PhoneInstallPane.qml" line="197"/>
-        <source>Ready. NectarLink uses the copy it downloaded from Google.</source>
+        <source>Ready. Orbimy Connect uses the copy it downloaded from Google.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../qml/components/PhoneInstallPane.qml" line="198"/>
-        <source>Ready. NectarLink uses the ones already on this PC.</source>
+        <source>Ready. Orbimy Connect uses the ones already on this PC.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../qml/components/PhoneInstallPane.qml" line="209"/>
-        <source>This PC doesn&apos;t have them yet. NectarLink can get them from Google: about 8 MB, kept in NectarLink&apos;s own folder, and also used to connect phones over a cable.</source>
+        <source>This PC doesn&apos;t have them yet. Orbimy Connect can get them from Google: about 8 MB, kept in Orbimy Connect&apos;s own folder, and also used to connect phones over a cable.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -13432,17 +13432,17 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/components/PhoneInstallPane.qml" line="337"/>
-        <source>Install NectarLink</source>
+        <source>Install Orbimy Connect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../qml/components/PhoneInstallPane.qml" line="347"/>
-        <source>NectarLink %1 comes from its own releases on GitHub and is checked before it&apos;s sent to the phone.</source>
+        <source>Orbimy Connect %1 comes from its own releases on GitHub and is checked before it&apos;s sent to the phone.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../qml/components/PhoneInstallPane.qml" line="348"/>
-        <source>NectarLink comes from its own releases on GitHub and is checked before it&apos;s sent to the phone.</source>
+        <source>Orbimy Connect comes from its own releases on GitHub and is checked before it&apos;s sent to the phone.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -13457,17 +13457,17 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/components/PhoneInstallPane.qml" line="630"/>
-        <source>NectarLink isn&apos;t on it yet</source>
+        <source>Orbimy Connect isn&apos;t on it yet</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../qml/components/PhoneInstallPane.qml" line="632"/>
-        <source>has NectarLink %1, %2 is newer</source>
+        <source>has Orbimy Connect %1, %2 is newer</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../qml/components/PhoneInstallPane.qml" line="634"/>
-        <source>has NectarLink %1</source>
+        <source>has Orbimy Connect %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -13488,12 +13488,12 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/components/PhoneInstallPane.qml" line="670"/>
-        <source>Downloading NectarLink… %1%</source>
+        <source>Downloading Orbimy Connect… %1%</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../qml/components/PhoneInstallPane.qml" line="671"/>
-        <source>Getting NectarLink…</source>
+        <source>Getting Orbimy Connect…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -13513,7 +13513,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/components/PhoneInstallPane.qml" line="718"/>
-        <source>NectarLink %1 is installed and opening on the phone. Finish its setup there, then pair it with this PC from Home.</source>
+        <source>Orbimy Connect %1 is installed and opening on the phone. Finish its setup there, then pair it with this PC from Home.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -13533,7 +13533,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/components/PhoneInstallPane.qml" line="780"/>
-        <source>Remove the NectarLink on %1 with everything it keeps, including the PCs it&apos;s paired with? This can&apos;t be undone.</source>
+        <source>Remove the Orbimy Connect on %1 with everything it keeps, including the PCs it&apos;s paired with? This can&apos;t be undone.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -13561,7 +13561,7 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="789"/>
-        <source>Update NectarLink on %1 to use its microphone.</source>
+        <source>Update Orbimy Connect on %1 to use its microphone.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -13589,7 +13589,7 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="794"/>
-        <source>The phone doesn&apos;t share that with this PC. Allow it in the NectarLink app on the phone.</source>
+        <source>The phone doesn&apos;t share that with this PC. Allow it in the Orbimy Connect app on the phone.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -13728,12 +13728,12 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/components/PhonePickerSheet.qml" line="428"/>
-        <source>Allow this PC to browse files in the NectarLink app on the phone, then try again.</source>
+        <source>Allow this PC to browse files in the Orbimy Connect app on the phone, then try again.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../qml/components/PhonePickerSheet.qml" line="429"/>
-        <source>Grant access to files in the NectarLink app on %1.</source>
+        <source>Grant access to files in the Orbimy Connect app on %1.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -13771,7 +13771,7 @@ What it needs
     <name>PhonePictureRow</name>
     <message>
         <location filename="../../qml/components/PhonePictureRow.qml" line="44"/>
-        <source>Needs NectarLink 0.1.7 on the phone.</source>
+        <source>Needs Orbimy Connect 0.1.7 on the phone.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -13899,7 +13899,7 @@ What it needs
     <name>PhoneSound</name>
     <message>
         <location filename="../rust_strings.h" line="796"/>
-        <source>%1 couldn&apos;t ask to share its sound. Restart Elevated on the phone if it&apos;s running, or check that NectarLink can show notifications there.</source>
+        <source>%1 couldn&apos;t ask to share its sound. Restart Elevated on the phone if it&apos;s running, or check that Orbimy Connect can show notifications there.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -13929,7 +13929,7 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="802"/>
-        <source>Update NectarLink on %1 to play its sound here.</source>
+        <source>Update Orbimy Connect on %1 to play its sound here.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -13992,7 +13992,7 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="814"/>
-        <source>Update NectarLink on %1 to back up its photos.</source>
+        <source>Update Orbimy Connect on %1 to back up its photos.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -14085,7 +14085,7 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="848"/>
-        <source>Update NectarLink on the phone to move originals. You can still save a copy.</source>
+        <source>Update Orbimy Connect on the phone to move originals. You can still save a copy.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -14773,7 +14773,7 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="854"/>
-        <source>Update NectarLink on %1 to play on it.</source>
+        <source>Update Orbimy Connect on %1 to play on it.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -14878,7 +14878,7 @@ What it needs
     <message>
         <location filename="../../qml/components/QuitRow.qml" line="31"/>
         <location filename="../../qml/components/QuitRow.qml" line="59"/>
-        <source>Quit NectarLink</source>
+        <source>Quit Orbimy Connect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -14891,7 +14891,7 @@ What it needs
     <name>QuitSheet</name>
     <message>
         <location filename="../../qml/components/QuitSheet.qml" line="23"/>
-        <source>Quit NectarLink?</source>
+        <source>Quit Orbimy Connect?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -15352,7 +15352,7 @@ What it needs
     <message>
         <location filename="../../qml/components/ReportSheet.qml" line="104"/>
         <location filename="../../qml/components/ReportSheet.qml" line="120"/>
-        <source>What part of NectarLink?</source>
+        <source>What part of Orbimy Connect?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -15384,7 +15384,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/components/ReportSheet.qml" line="216"/>
-        <source>This is everything in the report. It will be public on GitHub. It has no names, messages, files, numbers or addresses from NectarLink, only what you wrote above.</source>
+        <source>This is everything in the report. It will be public on GitHub. It has no names, messages, files, numbers or addresses from Orbimy Connect, only what you wrote above.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -15444,7 +15444,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/components/ReportSheet.qml" line="315"/>
-        <source>NectarLink couldn&apos;t reach the report service. It will send the report later by itself.</source>
+        <source>Orbimy Connect couldn&apos;t reach the report service. It will send the report later by itself.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -15530,12 +15530,12 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="898"/>
-        <source>Send to %1 with NectarLink</source>
+        <source>Send to %1 with Orbimy Connect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="899"/>
-        <source>Send with NectarLink</source>
+        <source>Send with Orbimy Connect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -15580,7 +15580,7 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="894"/>
-        <source>Files are turned off for this device. Turn them on in NectarLink.</source>
+        <source>Files are turned off for this device. Turn them on in Orbimy Connect.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -15610,7 +15610,7 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="896"/>
-        <source>Pair your phone in NectarLink to share with it.</source>
+        <source>Pair your phone in Orbimy Connect to share with it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -15779,7 +15779,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/components/SettingsLogic.qml" line="136"/>
-        <source>Needs a newer NectarLink on %1</source>
+        <source>Needs a newer Orbimy Connect on %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -15904,7 +15904,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/pages/SettingsPage.qml" line="5413"/>
-        <source>Keep NectarLink windows, mirrored screens, and popups out of screen shares and screenshots.</source>
+        <source>Keep Orbimy Connect windows, mirrored screens, and popups out of screen shares and screenshots.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -16298,12 +16298,12 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/pages/SettingsPage.qml" line="4434"/>
-        <source>NectarLink follows the system unless you pick one.</source>
+        <source>Orbimy Connect follows the system unless you pick one.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../qml/pages/SettingsPage.qml" line="4433"/>
-        <source>NectarLink follows Windows unless you pick one.</source>
+        <source>Orbimy Connect follows Windows unless you pick one.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -16512,7 +16512,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/pages/SettingsPage.qml" line="6307"/>
-        <source>Support NectarLink</source>
+        <source>Support Orbimy Connect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -17134,7 +17134,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/pages/SettingsPage.qml" line="1700"/>
-        <source>Pause pop-ups on Home stays on until you resume them, even when NectarLink or the PC restarts.</source>
+        <source>Pause pop-ups on Home stays on until you resume them, even when Orbimy Connect or the PC restarts.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -17723,7 +17723,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/pages/SettingsPage.qml" line="168"/>
-        <source>Use it as this PC&apos;s camera, as NectarLink Webcam.</source>
+        <source>Use it as this PC&apos;s camera, as Orbimy Connect Webcam.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -18301,7 +18301,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/pages/SettingsPage.qml" line="2952"/>
-        <source>Needs NectarLink signed with an Apple Developer ID, which this preview isn&apos;t yet. macOS only adds a camera from a signed app.</source>
+        <source>Needs Orbimy Connect signed with an Apple Developer ID, which this preview isn&apos;t yet. macOS only adds a camera from a signed app.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -18455,7 +18455,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/pages/SettingsPage.qml" line="3860"/>
-        <source>Makes everything bigger, text included. Applies when you restart NectarLink.</source>
+        <source>Makes everything bigger, text included. Applies when you restart Orbimy Connect.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -18913,7 +18913,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/pages/SettingsPage.qml" line="5837"/>
-        <source>Applies when NectarLink restarts.</source>
+        <source>Applies when Orbimy Connect restarts.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -19128,7 +19128,7 @@ What it needs
     <message>
         <location filename="../../qml/pages/SettingsPage.qml" line="6055"/>
         <location filename="../../qml/pages/SettingsPage.qml" line="6243"/>
-        <source>NectarLink %1</source>
+        <source>Orbimy Connect %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -19170,7 +19170,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/pages/SettingsPage.qml" line="6139"/>
-        <source>It&apos;s the same for everyone who uses NectarLink on this PC.</source>
+        <source>It&apos;s the same for everyone who uses Orbimy Connect on this PC.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -19251,7 +19251,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/pages/SettingsPage.qml" line="6308"/>
-        <source>NectarLink is free and open source. If it makes your days a little easier, you can help keep it going. Thank you!</source>
+        <source>Orbimy Connect is free and open source. If it makes your days a little easier, you can help keep it going. Thank you!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -19296,7 +19296,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/pages/SettingsPage.qml" line="6576"/>
-        <source>The phone asks once to let this PC in. NectarLink there also needs All files access, or this folder under Selected folders only.</source>
+        <source>The phone asks once to let this PC in. Orbimy Connect there also needs All files access, or this folder under Selected folders only.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -19409,7 +19409,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/pages/SettingsPage.qml" line="6829"/>
-        <source>Wi-Fi networks this PC has joined before. Your system keeps their passwords; NectarLink never sees them.</source>
+        <source>Wi-Fi networks this PC has joined before. Your system keeps their passwords; Orbimy Connect never sees them.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -19419,7 +19419,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/pages/SettingsPage.qml" line="6832"/>
-        <source>Wi-Fi networks this PC has joined before. Windows keeps their passwords; NectarLink never sees them.</source>
+        <source>Wi-Fi networks this PC has joined before. Windows keeps their passwords; Orbimy Connect never sees them.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -19529,7 +19529,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/pages/SettingsPage.qml" line="5840"/>
-        <source>Off: NectarLink never asks a phone on a cable for USB debugging. Wi-Fi works as usual, and Elevated can still start over Wireless debugging on the phone.</source>
+        <source>Off: Orbimy Connect never asks a phone on a cable for USB debugging. Wi-Fi works as usual, and Elevated can still start over Wireless debugging on the phone.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -19868,12 +19868,12 @@ What it needs
     <message>
         <location filename="../../qml/components/UnlockExtra.qml" line="70"/>
         <location filename="../../qml/pages/SettingsPage.qml" line="2950"/>
-        <source>Needs NectarLink in its default folder, Program Files. Reinstall it there to use this; your settings and pairings stay.</source>
+        <source>Needs Orbimy Connect in its default folder, Program Files. Reinstall it there to use this; your settings and pairings stay.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../qml/components/UnlockExtra.qml" line="151"/>
-        <source>Windows only loads this from NectarLink in Program Files. Reinstall it in its default folder, then turn this off and on.</source>
+        <source>Windows only loads this from Orbimy Connect in Program Files. Reinstall it in its default folder, then turn this off and on.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -19884,7 +19884,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/pages/SettingsPage.qml" line="3342"/>
-        <source>Pressing Play in NectarLink pauses whatever else is playing on this PC and your phones.</source>
+        <source>Pressing Play in Orbimy Connect pauses whatever else is playing on this PC and your phones.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -19963,7 +19963,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/pages/SettingsPage.qml" line="301"/>
-        <source>Quit NectarLink</source>
+        <source>Quit Orbimy Connect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -20019,7 +20019,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/pages/SettingsPage.qml" line="1680"/>
-        <source>Change this in NectarLink on %1</source>
+        <source>Change this in Orbimy Connect on %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -20062,7 +20062,7 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="915"/>
-        <source>Couldn&apos;t uninstall NectarLink: %1</source>
+        <source>Couldn&apos;t uninstall Orbimy Connect: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -20092,7 +20092,7 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="926"/>
-        <source>The uninstaller is missing. Reinstall NectarLink, then uninstall it.</source>
+        <source>The uninstaller is missing. Reinstall Orbimy Connect, then uninstall it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -20127,7 +20127,7 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="912"/>
-        <source>Closing NectarLink</source>
+        <source>Closing Orbimy Connect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -20175,17 +20175,17 @@ What it needs
     <name>SetupWindow</name>
     <message>
         <location filename="../../qml/setup/SetupWindow.qml" line="57"/>
-        <source>Uninstall NectarLink</source>
+        <source>Uninstall Orbimy Connect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../qml/setup/SetupWindow.qml" line="57"/>
-        <source>NectarLink Setup</source>
+        <source>Orbimy Connect Setup</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../qml/setup/SetupWindow.qml" line="73"/>
-        <source>Install NectarLink in</source>
+        <source>Install Orbimy Connect in</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -20198,12 +20198,12 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/setup/SetupWindow.qml" line="194"/>
-        <source>NectarLink</source>
+        <source>Orbimy Connect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../qml/setup/SetupWindow.qml" line="223"/>
-        <source>Couldn&apos;t uninstall NectarLink</source>
+        <source>Couldn&apos;t uninstall Orbimy Connect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -20213,27 +20213,27 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/setup/SetupWindow.qml" line="225"/>
-        <source>Uninstalling NectarLink</source>
+        <source>Uninstalling Orbimy Connect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../qml/setup/SetupWindow.qml" line="226"/>
-        <source>Updating NectarLink</source>
+        <source>Updating Orbimy Connect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../qml/setup/SetupWindow.qml" line="227"/>
-        <source>Installing NectarLink</source>
+        <source>Installing Orbimy Connect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../qml/setup/SetupWindow.qml" line="228"/>
-        <source>Uninstall NectarLink?</source>
+        <source>Uninstall Orbimy Connect?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../qml/setup/SetupWindow.qml" line="243"/>
-        <source>Sorry to see you go. This uninstalls NectarLink and deletes its settings and pairings on this PC. Files you received stay in %1.</source>
+        <source>Sorry to see you go. This uninstalls Orbimy Connect and deletes its settings and pairings on this PC. Files you received stay in %1.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -20283,7 +20283,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/setup/SetupWindow.qml" line="305"/>
-        <source>Keep NectarLink</source>
+        <source>Keep Orbimy Connect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -20314,12 +20314,12 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/setup/SetupWindow.qml" line="476"/>
-        <source>NectarLink is uninstalled</source>
+        <source>Orbimy Connect is uninstalled</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../qml/setup/SetupWindow.qml" line="476"/>
-        <source>NectarLink is ready</source>
+        <source>Orbimy Connect is ready</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -20344,12 +20344,12 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/setup/SetupWindow.qml" line="538"/>
-        <source>Open NectarLink</source>
+        <source>Open Orbimy Connect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../qml/setup/SetupWindow.qml" line="598"/>
-        <source>NectarLink goes into Program Files, or the folder you choose, for everyone on this PC. Setup also:</source>
+        <source>Orbimy Connect goes into Program Files, or the folder you choose, for everyone on this PC. Setup also:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -20400,7 +20400,7 @@ What it needs
     <name>ShelfWindow</name>
     <message>
         <location filename="../../qml/ShelfWindow.qml" line="20"/>
-        <source>NectarLink Shelf</source>
+        <source>Orbimy Connect Shelf</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -20720,7 +20720,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/components/StarPrompt.qml" line="317"/>
-        <source>Enjoying NectarLink?</source>
+        <source>Enjoying Orbimy Connect?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -20748,12 +20748,12 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="938"/>
-        <source>On the phone, allow All files access for NectarLink.</source>
+        <source>On the phone, allow All files access for Orbimy Connect.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="939"/>
-        <source>On the phone, turn on Browse this phone&apos;s storage in File Explorer in NectarLink.</source>
+        <source>On the phone, turn on Browse this phone&apos;s storage in File Explorer in Orbimy Connect.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -21253,7 +21253,7 @@ What it needs
     <name>Transfers</name>
     <message>
         <location filename="../rust_strings.h" line="975"/>
-        <source>Accept in NectarLink to save to %1</source>
+        <source>Accept in Orbimy Connect to save to %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -21344,7 +21344,7 @@ What it needs
     <name>TrayClickRows</name>
     <message>
         <location filename="../../qml/components/TrayClickRows.qml" line="32"/>
-        <source>Open NectarLink</source>
+        <source>Open Orbimy Connect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -21526,27 +21526,27 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="990"/>
-        <source>NectarLink %1 is available</source>
+        <source>Orbimy Connect %1 is available</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="991"/>
-        <source>NectarLink %1 is available.</source>
+        <source>Orbimy Connect %1 is available.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="992"/>
-        <source>NectarLink is still on the version you had. Try again from Settings.</source>
+        <source>Orbimy Connect is still on the version you had. Try again from Settings.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="993"/>
-        <source>NectarLink is up to date.</source>
+        <source>Orbimy Connect is up to date.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="994"/>
-        <source>NectarLink is updated to %1</source>
+        <source>Orbimy Connect is updated to %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -21586,7 +21586,7 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="1002"/>
-        <source>The update is installed. Restart NectarLink to use it.</source>
+        <source>The update is installed. Restart Orbimy Connect to use it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -21796,7 +21796,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/pages/WalkthroughPage.qml" line="1562"/>
-        <source>Keep NectarLink ready in the system tray when you sign in.</source>
+        <source>Keep Orbimy Connect ready in the system tray when you sign in.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -21841,7 +21841,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/pages/WalkthroughPage.qml" line="97"/>
-        <source>Welcome to NectarLink</source>
+        <source>Welcome to Orbimy Connect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -21851,7 +21851,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/pages/WalkthroughPage.qml" line="99"/>
-        <source>Install NectarLink on your phone</source>
+        <source>Install Orbimy Connect on your phone</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -21891,7 +21891,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/pages/WalkthroughPage.qml" line="110"/>
-        <source>Scan the QR code from the NectarLink Android app, or pick your phone from nearby devices.</source>
+        <source>Scan the QR code from the Orbimy Connect Android app, or pick your phone from nearby devices.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -22051,7 +22051,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/pages/WalkthroughPage.qml" line="1478"/>
-        <source>macOS asks the first time NectarLink shows one. Change it any time in System Settings › Notifications.</source>
+        <source>macOS asks the first time Orbimy Connect shows one. Change it any time in System Settings › Notifications.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -22071,7 +22071,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/pages/WalkthroughPage.qml" line="1485"/>
-        <source>Notifications are off for NectarLink in Windows Settings.</source>
+        <source>Notifications are off for Orbimy Connect in Windows Settings.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -22086,7 +22086,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/pages/WalkthroughPage.qml" line="1561"/>
-        <source>Keep NectarLink ready in the menu bar when you log in.</source>
+        <source>Keep Orbimy Connect ready in the menu bar when you log in.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -22116,7 +22116,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/pages/WalkthroughPage.qml" line="1672"/>
-        <source>Open the NectarLink Android app whenever you are ready to scan the QR code.</source>
+        <source>Open the Orbimy Connect Android app whenever you are ready to scan the QR code.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -22126,7 +22126,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/pages/WalkthroughPage.qml" line="1682"/>
-        <source>Browse every feature in NectarLink, see what permissions it needs, and jump straight to it.</source>
+        <source>Browse every feature in Orbimy Connect, see what permissions it needs, and jump straight to it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -22174,7 +22174,7 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="1009"/>
-        <source>Allow NectarLink Webcam in System Settings › General › Login Items &amp; Extensions › Camera Extensions, then try again.</source>
+        <source>Allow Orbimy Connect Webcam in System Settings › General › Login Items &amp; Extensions › Camera Extensions, then try again.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -22209,7 +22209,7 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="1016"/>
-        <source>Move NectarLink.app to the Applications folder, then try again.</source>
+        <source>Move Orbimy Connect.app to the Applications folder, then try again.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -22289,7 +22289,7 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="1032"/>
-        <source>The camera extension isn&apos;t inside this copy of NectarLink.app.</source>
+        <source>The camera extension isn&apos;t inside this copy of Orbimy Connect.app.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -22309,7 +22309,7 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="1036"/>
-        <source>The camera extension wasn&apos;t approved in time. Click Set up again, then turn on NectarLink Webcam in System Settings › General › Login Items &amp; Extensions › Camera Extensions.</source>
+        <source>The camera extension wasn&apos;t approved in time. Click Set up again, then turn on Orbimy Connect Webcam in System Settings › General › Login Items &amp; Extensions › Camera Extensions.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -22344,17 +22344,17 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="1043"/>
-        <source>This copy of NectarLink doesn&apos;t include the camera extension. Install NectarLink from its DMG into the Applications folder.</source>
+        <source>This copy of Orbimy Connect doesn&apos;t include the camera extension. Install Orbimy Connect from its DMG into the Applications folder.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1044"/>
-        <source>This phone can&apos;t share its screen. Update NectarLink on the phone.</source>
+        <source>This phone can&apos;t share its screen. Update Orbimy Connect on the phone.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1045"/>
-        <source>This phone&apos;s app doesn&apos;t support Webcam yet. Update NectarLink on the phone.</source>
+        <source>This phone&apos;s app doesn&apos;t support Webcam yet. Update Orbimy Connect on the phone.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -22374,7 +22374,7 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="1049"/>
-        <source>Waiting for your approval: turn on NectarLink Webcam in System Settings › General › Login Items &amp; Extensions › Camera Extensions.</source>
+        <source>Waiting for your approval: turn on Orbimy Connect Webcam in System Settings › General › Login Items &amp; Extensions › Camera Extensions.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -22389,7 +22389,7 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="1052"/>
-        <source>macOS didn&apos;t let this copy of NectarLink install the camera extension: its signature or provisioning profile doesn&apos;t allow system extensions.</source>
+        <source>macOS didn&apos;t let this copy of Orbimy Connect install the camera extension: its signature or provisioning profile doesn&apos;t allow system extensions.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -22412,12 +22412,12 @@ What it needs
     <name>WelcomePage</name>
     <message>
         <location filename="../../qml/pages/WelcomePage.qml" line="36"/>
-        <source>Welcome to NectarLink</source>
+        <source>Welcome to Orbimy Connect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../qml/pages/WelcomePage.qml" line="46"/>
-        <source>NectarLink couldn&apos;t start.</source>
+        <source>Orbimy Connect couldn&apos;t start.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -22484,7 +22484,7 @@ What it needs
     <name>YourReportsSheet</name>
     <message>
         <location filename="../../qml/components/YourReportsSheet.qml" line="27"/>
-        <source>NectarLink</source>
+        <source>Orbimy Connect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -22509,7 +22509,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/components/YourReportsSheet.qml" line="77"/>
-        <source>Reports sent from NectarLink stay here for 30 days, with the answers to them. You can reply from here without a GitHub account. Replies are public on GitHub, like the report.</source>
+        <source>Reports sent from Orbimy Connect stay here for 30 days, with the answers to them. You can reply from here without a GitHub account. Replies are public on GitHub, like the report.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -22554,7 +22554,7 @@ What it needs
     </message>
     <message>
         <location filename="../../qml/components/YourReportsSheet.qml" line="203"/>
-        <source>This report was sent before replies from NectarLink, so answer it on GitHub.</source>
+        <source>This report was sent before replies from Orbimy Connect, so answer it on GitHub.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>

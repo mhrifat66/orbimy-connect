@@ -16,7 +16,7 @@ namespace {
 using Reader = std::unique_ptr<void, void (*)(void*)>;
 using ReadFrame = void (*)(void*, unsigned char*, int, int);
 
-constexpr wchar_t CameraName[] = L"NectarLink Webcam";
+constexpr wchar_t CameraName[] = L"Orbimy Connect Webcam";
 constexpr REFERENCE_TIME FrameDuration = 333333;
 
 // The performance counter's ticks per second; fixed at boot.
