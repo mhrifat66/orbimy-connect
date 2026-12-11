@@ -603,6 +603,15 @@ mod tests {
     }
 
     #[test]
+    fn the_mark_keeps_the_orbimy_brand_palette() {
+        // Mahamudul's brand: orange on dark navy, off-white satellite.
+        assert_eq!(ORANGE, rgb(0xFF, 0x6A, 0x1A));
+        assert_eq!(RIM, ORANGE);
+        assert_eq!(TILE, rgb(0x14, 0x16, 0x1F));
+        assert_eq!(SATELLITE, rgb(0xF7, 0xF6, 0xF4));
+    }
+
+    #[test]
     fn renders_every_tray_size() {
         for size in [16, 20, 24, 32, 48, 64, 256] {
             let img = render(size);
