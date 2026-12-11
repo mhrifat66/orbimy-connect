@@ -36,7 +36,7 @@ pub fn write(phones: &[(DeviceId, String)]) -> windows::core::Result<()> {
         .map(|(id, name)| menu::Phone {
             id: id.to_string(),
             name: name.clone(),
-            title: tr!("SendTo", "Send to %1 with NectarLink", name),
+            title: tr!("SendTo", "Send to %1 with Orbimy Connect", name),
         })
         .collect();
     let mut key = HKEY::default();
@@ -55,7 +55,7 @@ pub fn write(phones: &[(DeviceId, String)]) -> windows::core::Result<()> {
         )
     }
     .ok()?;
-    let title = tr!("SendTo", "Send with NectarLink");
+    let title = tr!("SendTo", "Send with Orbimy Connect");
     let result = set(key, menu::TITLE, REG_SZ, &[title])
         .and_then(|()| set(key, menu::PHONES, REG_MULTI_SZ, &menu::encode(&phones)));
     // SAFETY: the key was opened above.

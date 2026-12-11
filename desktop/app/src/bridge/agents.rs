@@ -279,7 +279,7 @@ pub fn prompt_for(place: &Place, label: &str) -> Option<String> {
     }
     let exe = &place.exe;
     let mut text = format!(
-        r#"Set yourself up to use NectarLink, the app that links this PC to my phone. Do the steps yourself, then tell me what you changed.
+        r#"Set yourself up to use Orbimy Connect, the app that links this PC to my phone. Do the steps yourself, then tell me what you changed.
 
 1. Pick the way that suits you.
    MCP, if you support MCP servers over stdio. Add a server named "nectarlink":

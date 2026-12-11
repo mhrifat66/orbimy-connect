@@ -221,7 +221,7 @@ fn run(wake: &mpsc::Receiver<()>) {
                     }
                 }
                 if let Some(session) = link.as_mut() {
-                    let small_text = tr!("DiscordPresence", "via NectarLink");
+                    let small_text = tr!("DiscordPresence", "via Orbimy Connect");
                     match session.set_activity(target, std::process::id(), &small_text) {
                         Ok(()) => {
                             shown = target.cloned();
@@ -622,13 +622,13 @@ mod tests {
         // Sampled at 1,000 s, 50 s in, 200 s long.
         assert_eq!(activity.start_ms, Some(950_000));
         assert_eq!(activity.end_ms, Some(1_150_000));
-        let json = activity.to_json("via NectarLink");
+        let json = activity.to_json("via Orbimy Connect");
         assert_eq!(json["type"], 2);
         assert_eq!(json["details"], "Song");
         assert_eq!(json["state"], "Artist");
         assert_eq!(json["timestamps"]["start"], 950);
         assert_eq!(json["timestamps"]["end"], 1_150);
-        assert_eq!(json["assets"]["small_text"], "via NectarLink");
+        assert_eq!(json["assets"]["small_text"], "via Orbimy Connect");
         assert_eq!(json["assets"]["small_image"], SMALL_IMAGE);
     }
 
@@ -792,8 +792,8 @@ mod tests {
         ]);
         let mut session = Session::open(discord, "123").unwrap();
         let activity = Activity::from_view(&view(PHONE, player("app", true))).unwrap();
-        session.set_activity(Some(&activity), 42, "via NectarLink").unwrap();
-        session.set_activity(None, 42, "via NectarLink").unwrap();
+        session.set_activity(Some(&activity), 42, "via Orbimy Connect").unwrap();
+        session.set_activity(None, 42, "via Orbimy Connect").unwrap();
         let told = session.stream.told();
         assert_eq!(told[0], (OP_HANDSHAKE, json!({ "v": 1, "client_id": "123" })));
         assert_eq!(told[1].0, OP_FRAME);

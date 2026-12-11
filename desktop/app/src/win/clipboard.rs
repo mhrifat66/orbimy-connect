@@ -213,7 +213,7 @@ fn run() -> windows::core::Result<()> {
         CreateWindowExW(
             WINDOW_EX_STYLE(0),
             w!("Nectarlink.Clipboard"),
-            w!("NectarLink clipboard"),
+            w!("Orbimy Connect clipboard"),
             WINDOW_STYLE(0),
             0,
             0,
@@ -633,7 +633,7 @@ fn format(name: &str) -> u32 {
 }
 
 fn photo_format() -> u32 {
-    format("NectarLink Photos Copy")
+    format("Orbimy Connect Photos Copy")
 }
 
 /// Discard a staged Photos copy before releasing the clipboard's OLE owner.
@@ -1468,7 +1468,7 @@ mod tests {
 
     #[test]
     fn cf_html_and_rtf_round_trip() {
-        let frag = "<p><b>Hello</b> <i>NectarLink</i> 🐝</p>";
+        let frag = "<p><b>Hello</b> <i>Orbimy Connect</i> 🐝</p>";
         let encoded = encode_cf_html(frag);
         assert_eq!(decode_cf_html(&encoded).as_deref(), Some(frag));
 

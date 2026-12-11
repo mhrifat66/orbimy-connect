@@ -34,16 +34,16 @@ pub enum ClientError {
 impl std::fmt::Display for ClientError {
     fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
         match self {
-            ClientError::AppNotRunning => write!(f, "NectarLink isn't running on this PC."),
-            ClientError::AccessOff => write!(f, "AI agent access is turned off in NectarLink."),
+            ClientError::AppNotRunning => write!(f, "Orbimy Connect isn't running on this PC."),
+            ClientError::AccessOff => write!(f, "AI agent access is turned off in Orbimy Connect."),
             ClientError::NotListening(e) => {
-                write!(f, "NectarLink is running, but agent access couldn't start: {e}")
+                write!(f, "Orbimy Connect is running, but agent access couldn't start: {e}")
             }
             ClientError::UnknownAgent(a) => write!(
                 f,
-                "There's no agent named {a:?} in NectarLink. Add it in NectarLink: Settings > AI agents."
+                "There's no agent named {a:?} in Orbimy Connect. Add it in Orbimy Connect: Settings > AI agents."
             ),
-            ClientError::Io(e) => write!(f, "Couldn't reach NectarLink: {e}"),
+            ClientError::Io(e) => write!(f, "Couldn't reach Orbimy Connect: {e}"),
         }
     }
 }
@@ -54,14 +54,14 @@ impl ClientError {
     /// The same shape the gateway answers with, so agents see one kind of error.
     pub fn to_json(&self) -> Value {
         let (code, user_action) = match self {
-            ClientError::AppNotRunning => ("APP_NOT_RUNNING", Some("Open NectarLink on this PC.")),
+            ClientError::AppNotRunning => ("APP_NOT_RUNNING", Some("Open Orbimy Connect on this PC.")),
             ClientError::AccessOff => {
-                ("AGENT_ACCESS_OFF", Some("Turn it on in NectarLink: Settings > AI agents."))
+                ("AGENT_ACCESS_OFF", Some("Turn it on in Orbimy Connect: Settings > AI agents."))
             }
             ClientError::NotListening(_) => (
                 "APP_NOT_READY",
                 Some(
-                    "Turn AI agent access off and on again in NectarLink (Settings > AI agents), or restart NectarLink.",
+                    "Turn AI agent access off and on again in Orbimy Connect (Settings > AI agents), or restart Orbimy Connect.",
                 ),
             ),
             ClientError::UnknownAgent(_) => ("UNAUTHENTICATED", None),

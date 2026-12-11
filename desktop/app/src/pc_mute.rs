@@ -138,7 +138,7 @@ impl Keeper {
         if self.muted_by_us || !note.written() {
             return;
         }
-        tracing::info!("unmuting this PC's speakers, muted for a phone before NectarLink stopped");
+        tracing::info!("unmuting this PC's speakers, muted for a phone before Orbimy Connect stopped");
         unmute(speakers, note);
     }
 }

@@ -124,7 +124,7 @@ pub fn on_event(event: &NodeEvent) {
         key: device.to_string(),
         title,
         body,
-        attribution: "NectarLink".into(),
+        attribution: "Orbimy Connect".into(),
         icon: None,
         image: None,
         actions: Vec::new(),

@@ -13,9 +13,9 @@
     <key>CFBundleInfoDictionaryVersion</key>
     <string>6.0</string>
     <key>CFBundleName</key>
-    <string>NectarLink</string>
+    <string>Orbimy Connect</string>
     <key>CFBundleDisplayName</key>
-    <string>NectarLink</string>
+    <string>Orbimy Connect</string>
     <key>CFBundlePackageType</key>
     <string>APPL</string>
     <key>CFBundleShortVersionString</key>
@@ -27,12 +27,12 @@
     <key>NSHighResolutionCapable</key>
     <true/>
     <key>NSLocalNetworkUsageDescription</key>
-    <string>NectarLink discovers and connects to your paired phone over the local network.</string>
+    <string>Orbimy Connect discovers and connects to your paired phone over the local network.</string>
     <key>NSBluetoothAlwaysUsageDescription</key>
-    <string>NectarLink uses Bluetooth to discover nearby paired devices.</string>
+    <string>Orbimy Connect uses Bluetooth to discover nearby paired devices.</string>
     <key>NSMicrophoneUsageDescription</key>
-    <string>NectarLink records the Mac's microphone when you talk on a phone call through the Mac.</string>
+    <string>Orbimy Connect records the Mac's microphone when you talk on a phone call through the Mac.</string>
     <key>NSContactsUsageDescription</key>
-    <string>NectarLink shows your Mac's contacts, next to your phone's, when you write a message or a call comes in.</string>
+    <string>Orbimy Connect shows your Mac's contacts, next to your phone's, when you write a message or a call comes in.</string>
 </dict>
 </plist>

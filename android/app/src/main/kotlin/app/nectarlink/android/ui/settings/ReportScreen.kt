@@ -389,7 +389,7 @@ private fun issueUrl(issue: ULong): String? = StoreLinks.ISSUES.takeIf { it.isNo
  * the copy preview, and so NectarLink doesn't send it to the PC as a copy.
  */
 private fun copyReport(context: Context, text: String) {
-    val clip = ClipData.newPlainText("NectarLink report", text).apply {
+    val clip = ClipData.newPlainText("Orbimy Connect report", text).apply {
         description.extras = PersistableBundle().apply {
             // ClipDescription.EXTRA_IS_SENSITIVE, from Android 13; older ones ignore it.
             putBoolean("android.content.extra.IS_SENSITIVE", true)

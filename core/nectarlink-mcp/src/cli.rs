@@ -25,7 +25,7 @@ fn exit_code(reply: &Value) -> i32 {
 }
 
 fn connect(agent: &str, channel: &str) -> Result<AppClient, Value> {
-    let dir = app_dir().ok_or_else(|| json!({ "ok": false, "error": { "code": "APP_NOT_RUNNING", "message": "No data folder for NectarLink on this PC." } }))?;
+    let dir = app_dir().ok_or_else(|| json!({ "ok": false, "error": { "code": "APP_NOT_RUNNING", "message": "No data folder for Orbimy Connect on this PC." } }))?;
     AppClient::connect(&dir, agent, channel).map_err(|e| e.to_json())
 }
 

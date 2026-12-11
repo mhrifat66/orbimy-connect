@@ -40,7 +40,7 @@ use crate::{
 };
 
 /// Where the feeds are: `<FEEDS><channel>.sig.json`.
-const FEEDS: &str = "https://raw.githubusercontent.com/thtbee/nectarlink/channels/";
+const FEEDS: &str = "https://raw.githubusercontent.com/mhrifat66/orbimy-connect/channels/";
 /// The only place a feed's files may come from.
 pub const RELEASE_DOWNLOADS: &str = "https://github.com/thtbee/nectarlink/releases/download/";
 /// Release notes live on the repository's own pages.

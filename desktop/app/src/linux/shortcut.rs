@@ -91,14 +91,14 @@ pub fn write(path: &Path, shortcut: &Shortcut) -> Result<()> {
     let content = format!(
         "[Desktop Entry]\n\
          Type=Application\n\
-         Name=NectarLink\n\
+         Name=Orbimy Connect\n\
          Comment={desc}\n\
          Exec=\"{exec_target}\" {args}\n\
          Icon=nectarlink\n\
          Terminal=false\n\
          X-NectarLink-Target={raw_target}\n\
          X-NectarLink-Args={args}\n\
-         X-NectarLink-Comment={desc}\n",
+         X-Orbimy Connect-Comment={desc}\n",
     );
     write_file_nofollow(path, &content, 0o644)?;
 
@@ -115,7 +115,7 @@ pub fn write(path: &Path, shortcut: &Shortcut) -> Result<()> {
 pub fn target(path: &Path) -> Option<PathBuf> {
     let text = std::fs::read_to_string(path).ok()?;
     for line in text.lines() {
-        if let Some(rest) = line.strip_prefix("X-NectarLink-Target=") {
+        if let Some(rest) = line.strip_prefix("X-Orbimy Connect-Target=") {
             let trimmed = rest.trim();
             if !trimmed.is_empty() {
                 return Some(PathBuf::from(trimmed));
@@ -129,7 +129,7 @@ pub fn target(path: &Path) -> Option<PathBuf> {
 pub fn arguments(path: &Path) -> Option<String> {
     let text = std::fs::read_to_string(path).ok()?;
     for line in text.lines() {
-        if let Some(rest) = line.strip_prefix("X-NectarLink-Args=") {
+        if let Some(rest) = line.strip_prefix("X-Orbimy Connect-Args=") {
             return Some(rest.to_string());
         }
     }
@@ -143,11 +143,11 @@ fn read_shortcut(path: &Path) -> Option<Shortcut> {
     let mut args = None;
     let mut comment = String::new();
     for line in text.lines() {
-        if let Some(rest) = line.strip_prefix("X-NectarLink-Target=") {
+        if let Some(rest) = line.strip_prefix("X-Orbimy Connect-Target=") {
             target = Some(PathBuf::from(rest));
-        } else if let Some(rest) = line.strip_prefix("X-NectarLink-Args=") {
+        } else if let Some(rest) = line.strip_prefix("X-Orbimy Connect-Args=") {
             args = Some(rest.to_string());
-        } else if let Some(rest) = line.strip_prefix("X-NectarLink-Comment=") {
+        } else if let Some(rest) = line.strip_prefix("X-Orbimy Connect-Comment=") {
             comment = rest.to_string();
         }
     }
@@ -243,10 +243,10 @@ fn format_menu_label(path: &Path) -> String {
     let stem = cleaned.replace("..", "").trim().to_string();
     let stem = if stem.is_empty() { "Phone" } else { stem.as_str() };
     let with_prefix = if stem.starts_with("Send to ") { stem.to_string() } else { format!("Send to {stem}") };
-    if with_prefix.ends_with("(NectarLink)") || with_prefix.contains("(NectarLink ") {
+    if with_prefix.ends_with("(Orbimy Connect)") || with_prefix.contains("(Orbimy Connect ") {
         with_prefix
     } else {
-        format!("{with_prefix} (NectarLink)")
+        format!("{with_prefix} (Orbimy Connect)")
     }
 }
 
@@ -355,7 +355,7 @@ pub fn write_file_manager_integrations(
         for entry in rd.flatten() {
             let p = entry.path();
             if let Some(name) = p.file_name().and_then(|s| s.to_str()) {
-                let is_nectarlink = name.ends_with("(NectarLink)") || name.contains("(NectarLink ");
+                let is_nectarlink = name.ends_with("(Orbimy Connect)") || name.contains("(Orbimy Connect ");
                 if is_nectarlink && !desired_nautilus.contains(name) {
                     let _ = std::fs::remove_file(&p);
                 }
@@ -523,7 +523,7 @@ mod tests {
             arguments: "--send-to pixel9".to_string(),
             description: "Send to Pixel 9".to_string(),
         };
-        let lnk2 = send_to.join("Galaxy S25 (NectarLink).lnk");
+        let lnk2 = send_to.join("Galaxy S25 (Orbimy Connect).lnk");
         let sc2 = Shortcut {
             target: PathBuf::from("/usr/bin/nectarlink-desktop"),
             arguments: "--send-to s25".to_string(),
@@ -533,8 +533,8 @@ mod tests {
         write_file_manager_integrations(tmp.path(), &[(lnk1.clone(), sc1.clone()), (lnk2.clone(), sc2)])
             .expect("write integrations");
 
-        let nautilus_p1 = tmp.path().join("nautilus/scripts/Send to Pixel 9 (NectarLink)");
-        let nautilus_p2 = tmp.path().join("nautilus/scripts/Send to Galaxy S25 (NectarLink)");
+        let nautilus_p1 = tmp.path().join("nautilus/scripts/Send to Pixel 9 (Orbimy Connect)");
+        let nautilus_p2 = tmp.path().join("nautilus/scripts/Send to Galaxy S25 (Orbimy Connect)");
         let kio_p1 = tmp.path().join("kio/servicemenus/nectarlink-send-pixel9.desktop");
         let kio_p2 = tmp.path().join("kio/servicemenus/nectarlink-send-s25.desktop");
         let act_p1 = tmp.path().join("file-manager/actions/nectarlink-send-pixel9.desktop");
@@ -587,7 +587,7 @@ mod tests {
         let nemo = tmp.path().join("nemo/actions/nectarlink-send-pixel9.nemo_action");
         let text = std::fs::read_to_string(&nemo).unwrap();
         assert!(text.starts_with("[Nemo Action]\n"));
-        assert!(text.contains("\nName=Send to 100 Pixel (NectarLink)\n"), "{text}");
+        assert!(text.contains("\nName=Send to 100 Pixel (Orbimy Connect)\n"), "{text}");
         assert!(text.contains("\nExec=\"/usr/bin/nectarlink-desktop\" --send-to pixel9 %F\n"));
         assert!(text.contains("\nExtensions=any;\n"));
         write_file_manager_integrations(tmp.path(), &[]).unwrap();
@@ -617,7 +617,7 @@ mod tests {
         write_thunar_actions(tmp.path(), &[(lnk.clone(), sc.clone())]).unwrap();
         let text = std::fs::read_to_string(&uca).unwrap();
         assert!(text.contains("<name>Open Terminal Here</name>"));
-        assert!(text.contains("<name>Send to Pixel &lt;9&gt; (NectarLink)</name>"), "{text}");
+        assert!(text.contains("<name>Send to Pixel &lt;9&gt; (Orbimy Connect)</name>"), "{text}");
         assert!(text.contains("<unique-id>nectarlink-send-pixel9</unique-id>"));
         assert!(text.contains(
             "<command>&apos;/opt/user&apos;\\&apos;&apos;s bin/nectarlink-desktop&apos; --send-to pixel9 %F</command>"

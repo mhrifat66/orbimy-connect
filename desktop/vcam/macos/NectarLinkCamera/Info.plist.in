@@ -11,9 +11,9 @@
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>NectarLink Webcam</string>
+	<string>Orbimy Connect Webcam</string>
 	<key>CFBundleDisplayName</key>
-	<string>NectarLink Webcam</string>
+	<string>Orbimy Connect Webcam</string>
 	<key>CFBundlePackageType</key>
 	<string>SYSX</string>
 	<key>CFBundleShortVersionString</key>
@@ -30,6 +30,6 @@
 	<key>NLAppGroupID</key>
 	<string>@APP_GROUP_ID@</string>
 	<key>NSSystemExtensionUsageDescription</key>
-	<string>NectarLink uses a Camera Extension to provide your phone's camera as a virtual webcam to apps like Zoom, Teams, and Meet.</string>
+	<string>Orbimy Connect uses a Camera Extension to provide your phone's camera as a virtual webcam to apps like Zoom, Teams, and Meet.</string>
 </dict>
 </plist>

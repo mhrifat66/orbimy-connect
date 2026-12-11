@@ -13,6 +13,9 @@ object NectarlinkServiceContract {
     /** Package prefix reserved for NectarLink app variants; never eligible for remote uninstall. */
     const val OWN_PACKAGE_PREFIX = "app.nectarlink"
 
+    /** Orbimy Connect's own applicationId (this fork); protected the same way. */
+    const val ORBIMY_PACKAGE = "app.mhrifat.orbimyconnect"
+
     /** Only activity that may be launched from the background on behalf of NectarLink. */
     const val ALLOWED_BACKGROUND_ACTIVITY = "app.nectarlink.android.service.PcStartActivity"
 
@@ -50,7 +53,8 @@ object NectarlinkServiceContract {
     fun isValidPackageName(pkg: String): Boolean = PACKAGE_NAME_REGEX.matches(pkg)
 
     fun isNectarlinkPackage(pkg: String): Boolean =
-        pkg == OWN_PACKAGE_PREFIX || pkg.startsWith("$OWN_PACKAGE_PREFIX.")
+        pkg == OWN_PACKAGE_PREFIX || pkg.startsWith("$OWN_PACKAGE_PREFIX.") ||
+            pkg == ORBIMY_PACKAGE || pkg.startsWith("$ORBIMY_PACKAGE.")
 
     fun isAllowedUninstallPackage(pkg: String, extraForbiddenPackage: String? = null): Boolean {
         if (!isValidPackageName(pkg)) return false

@@ -6,8 +6,8 @@ import QtQuick
 QtObject {
     readonly property var data: ({
       "brand": {
-        "markDark": "#FFB95F",
-        "markLight": "#8A5100"
+        "markDark": "#FF8A3D",
+        "markLight": "#E45A12"
       },
       "call": {
         "accept": "#1E8E3E",
@@ -121,7 +121,7 @@ QtObject {
       },
       "themes": {
         "bloom": {
-          "defaultSeed": "honey",
+          "defaultSeed": "orbimy",
           "description": "Default. Minimal Material You: neutral surfaces, color only where it carries meaning.",
           "dynamicColor": true,
           "fonts": {
@@ -284,6 +284,43 @@ QtObject {
                 "surfaceContainerLow": "#F1F4FA"
               },
               "seed": "#3D7DA8"
+            },
+            "orbimy": {
+              "dark": {
+                "onPrimary": "#462A14",
+                "onPrimaryContainer": "#FFDCC7",
+                "onSecondaryContainer": "#F3E2D8",
+                "onSurface": "#E3E2E0",
+                "onSurfaceVariant": "#CFC8C0",
+                "outline": "#9A8F85",
+                "outlineVariant": "#4A423A",
+                "primary": "#FFB787",
+                "primaryContainer": "#72360F",
+                "secondaryContainer": "#4E4540",
+                "surface": "#14161F",
+                "surfaceContainer": "#1D2029",
+                "surfaceContainerHigh": "#262A36",
+                "surfaceContainerHighest": "#303543",
+                "surfaceContainerLow": "#101218"
+              },
+              "light": {
+                "onPrimary": "#FFFFFF",
+                "onPrimaryContainer": "#2D1604",
+                "onSecondaryContainer": "#251911",
+                "onSurface": "#1C1C1C",
+                "onSurfaceVariant": "#55483E",
+                "outline": "#87776B",
+                "outlineVariant": "#D0C4BB",
+                "primary": "#A04107",
+                "primaryContainer": "#FFDCC7",
+                "secondaryContainer": "#F3E2D8",
+                "surface": "#F7F6F4",
+                "surfaceContainer": "#F0EDEA",
+                "surfaceContainerHigh": "#EAE8E3",
+                "surfaceContainerHighest": "#E6E2DC",
+                "surfaceContainerLow": "#F1EFEC"
+              },
+              "seed": "#FF6A1A"
             },
             "sage": {
               "dark": {

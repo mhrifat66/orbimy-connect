@@ -9,7 +9,7 @@ use clap::{Parser, Subcommand};
 #[command(
     name = "nectarlink-agent",
     version,
-    about = "Lets AI agents use NectarLink, through the running app"
+    about = "Lets AI agents use Orbimy Connect, through the running app"
 )]
 struct Cli {
     #[command(subcommand)]

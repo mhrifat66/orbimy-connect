@@ -31,7 +31,7 @@ pub const CALL_END: &str = "end";
 
 /// What NectarLink's own notifications say they're from; macOS shows the
 /// app's name already, so it isn't repeated under the title.
-const APP_NAME: &str = "NectarLink";
+const APP_NAME: &str = "Orbimy Connect";
 
 /// The most buttons a notification gets, besides a reply field.
 const MAX_ACTIONS: usize = 4;

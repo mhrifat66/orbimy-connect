@@ -49,7 +49,7 @@ const UI_SET_ABSBIT: c_ulong = 0x4004_5567;
 const UI_SET_PROPBIT: c_ulong = 0x4004_556e;
 const UI_ABS_SETUP: c_ulong = 0x401c_5504;
 
-const DEVICE_NAME: &[u8] = b"NectarLink Pen";
+const DEVICE_NAME: &[u8] = b"Orbimy Connect Pen";
 
 /// Axis units per pixel of the screen shown, so a position between pixels
 /// stays between them.

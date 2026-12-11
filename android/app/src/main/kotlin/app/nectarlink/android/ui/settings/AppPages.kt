@@ -300,6 +300,7 @@ internal fun bloomSeedLabel(seed: String?) = when (seed) {
     "black" -> R.string.settings_seed_black
     "lavender" -> R.string.settings_seed_lavender
     "ocean" -> R.string.settings_seed_ocean
+    "orbimy" -> R.string.settings_seed_orbimy
     "sage" -> R.string.settings_seed_sage
     else -> R.string.settings_seed_honey
 }
@@ -532,6 +533,10 @@ internal fun HelpPage(env: SettingsEnv) {
                 "fdroid" -> stringResource(R.string.settings_updates_from_fdroid)
                 else -> null
             },
+        )
+        InfoRow(
+            key = "help.based_on",
+            title = stringResource(R.string.about_based_on),
         )
         UpdateCheckRow(env.updater)
     }

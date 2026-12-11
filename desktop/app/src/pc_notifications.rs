@@ -54,6 +54,7 @@ pub fn is_blocked_self_source(app_name: &str) -> bool {
     let lower = app_name.trim().to_lowercase();
     lower.is_empty()
         || lower.contains("nectarlink")
+        || lower.contains("orbimy")
         || lower == "notify-send"
         || lower == "org.freedesktop.notifications"
 }
@@ -251,7 +252,7 @@ mod tests {
 
     #[test]
     fn blocks_self_source_notifications() {
-        assert!(is_blocked_self_source("NectarLink"));
+        assert!(is_blocked_self_source("Orbimy Connect"));
         assert!(is_blocked_self_source("nectarlink-desktop"));
         assert!(is_blocked_self_source("notify-send"));
         assert!(is_blocked_self_source(""));
@@ -261,7 +262,7 @@ mod tests {
 
     #[test]
     fn forward_pc_toast_ignores_self_and_empty() {
-        assert!(!forward_pc_toast("NectarLink", "Connected", "Pixel 9"));
+        assert!(!forward_pc_toast("Orbimy Connect", "Connected", "Pixel 9"));
         assert!(!forward_pc_toast("Firefox", "   ", ""));
     }
 

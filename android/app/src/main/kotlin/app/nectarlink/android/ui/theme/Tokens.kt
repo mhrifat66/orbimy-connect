@@ -30,7 +30,7 @@ data class Palette(
 data class Seed(val color: Color, val light: Palette, val dark: Palette)
 
 object Tokens {
-    const val DEFAULT_SEED = "honey"
+    const val DEFAULT_SEED = "orbimy"
 
     val bloomSeeds: Map<String, Seed> = linkedMapOf(
         "black" to Seed(
@@ -179,6 +179,43 @@ object Tokens {
                 onSurfaceVariant = Color(0xFFC2C7CF),
                 outline = Color(0xFF8C9199),
                 outlineVariant = Color(0xFF42474E),
+            ),
+        ),
+        "orbimy" to Seed(
+            color = Color(0xFFFF6A1A),
+            light = Palette(
+                primary = Color(0xFFA04107),
+                onPrimary = Color(0xFFFFFFFF),
+                primaryContainer = Color(0xFFFFDCC7),
+                onPrimaryContainer = Color(0xFF2D1604),
+                secondaryContainer = Color(0xFFF3E2D8),
+                onSecondaryContainer = Color(0xFF251911),
+                surface = Color(0xFFF7F6F4),
+                surfaceContainerLow = Color(0xFFF1EFEC),
+                surfaceContainer = Color(0xFFF0EDEA),
+                surfaceContainerHigh = Color(0xFFEAE8E3),
+                surfaceContainerHighest = Color(0xFFE6E2DC),
+                onSurface = Color(0xFF1C1C1C),
+                onSurfaceVariant = Color(0xFF55483E),
+                outline = Color(0xFF87776B),
+                outlineVariant = Color(0xFFD0C4BB),
+            ),
+            dark = Palette(
+                primary = Color(0xFFFFB787),
+                onPrimary = Color(0xFF462A14),
+                primaryContainer = Color(0xFF72360F),
+                onPrimaryContainer = Color(0xFFFFDCC7),
+                secondaryContainer = Color(0xFF4E4540),
+                onSecondaryContainer = Color(0xFFF3E2D8),
+                surface = Color(0xFF14161F),
+                surfaceContainerLow = Color(0xFF101218),
+                surfaceContainer = Color(0xFF1D2029),
+                surfaceContainerHigh = Color(0xFF262A36),
+                surfaceContainerHighest = Color(0xFF303543),
+                onSurface = Color(0xFFE3E2E0),
+                onSurfaceVariant = Color(0xFFCFC8C0),
+                outline = Color(0xFF9A8F85),
+                outlineVariant = Color(0xFF4A423A),
             ),
         ),
         "sage" to Seed(

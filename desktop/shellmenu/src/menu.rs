@@ -63,7 +63,7 @@ mod tests {
     use super::*;
 
     fn phone(id: &str, name: &str) -> Phone {
-        Phone { id: id.into(), name: name.into(), title: format!("Send to {name} with NectarLink") }
+        Phone { id: id.into(), name: name.into(), title: format!("Send to {name} with Orbimy Connect") }
     }
 
     #[test]

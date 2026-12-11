@@ -192,7 +192,7 @@ impl Step {
     /// What the window says while this step runs. Call on the Qt thread.
     pub fn label(self) -> String {
         match self {
-            Step::Closing => tr!("Setup", "Closing NectarLink"),
+            Step::Closing => tr!("Setup", "Closing Orbimy Connect"),
             Step::Files => tr!("Setup", "Copying files"),
             #[cfg(not(target_os = "linux"))]
             Step::Firewall => tr!("Setup", "Allowing through Windows Firewall"),
@@ -259,7 +259,7 @@ pub enum Outcome {
 /// asked to (#102).
 #[cfg(windows)]
 pub fn has_desktop_shortcut() -> bool {
-    crate::platform::shortcut::public_desktop_dir().is_some_and(|dir| dir.join("NectarLink.lnk").is_file())
+    crate::platform::shortcut::public_desktop_dir().is_some_and(|dir| dir.join("Orbimy Connect.lnk").is_file())
 }
 
 #[cfg(not(windows))]
@@ -376,7 +376,7 @@ pub fn remove(installed: &Path, mut on_event: impl FnMut(Event)) -> Outcome {
     if !uninstaller.is_file() {
         return Outcome::Failed(tr!(
             "Setup",
-            "The uninstaller is missing. Reinstall NectarLink, then uninstall it."
+            "The uninstaller is missing. Reinstall Orbimy Connect, then uninstall it."
         ));
     }
     let progress = progress_file("remove");
@@ -443,7 +443,7 @@ pub fn remove(installed: &Path, mut on_event: impl FnMut(Event)) -> Outcome {
         }
         Ok(126 | 127) => Outcome::Declined,
         Ok(code) => Outcome::Failed(tr!("Setup", "Uninstall stopped with code %1.", code)),
-        Err(e) => Outcome::Failed(tr!("Setup", "Couldn't uninstall NectarLink: %1", e)),
+        Err(e) => Outcome::Failed(tr!("Setup", "Couldn't uninstall Orbimy Connect: %1", e)),
     }
 }
 
@@ -465,8 +465,8 @@ pub fn received_folder_label() -> String {
     let chosen = user_data_dir().and_then(|data| crate::settings::Settings::load(&data).received_folder);
     match chosen.filter(|dir| !dir.as_os_str().is_empty()) {
         Some(dir) => crate::core_host::folder_label(&dir),
-        None if cfg!(windows) => "Downloads\\Nectarlink".into(),
-        None => "Downloads/Nectarlink".into(),
+        None if cfg!(windows) => "Downloads\\OrbimyConnect".into(),
+        None => "Downloads/OrbimyConnect".into(),
     }
 }
 
@@ -475,7 +475,7 @@ pub fn remove_user_data() {
     if let Err(e) = std::fs::remove_dir_all(&data)
         && e.kind() != std::io::ErrorKind::NotFound
     {
-        tracing::warn!(error = %e, "can't remove all of NectarLink's data");
+        tracing::warn!(error = %e, "can't remove all of Orbimy Connect's data");
     }
 }
 

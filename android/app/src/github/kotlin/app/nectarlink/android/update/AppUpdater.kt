@@ -688,7 +688,7 @@ class AppUpdater(context: Context) {
     companion object {
         private const val TAG = "AppUpdater"
         /** The channels' signed feeds: `<FEEDS><channel>.sig.json`. */
-        private const val FEEDS = "https://raw.githubusercontent.com/thtbee/nectarlink/channels/"
+        private const val FEEDS = "https://raw.githubusercontent.com/mhrifat66/orbimy-connect/channels/"
 
         /** The only place an update is downloaded from. */
         private const val RELEASE_DOWNLOADS = "https://github.com/thtbee/nectarlink/releases/download/"

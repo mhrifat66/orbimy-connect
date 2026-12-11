@@ -63,9 +63,9 @@ pub fn extension_bundle_path() -> Option<PathBuf> {
 fn find_extension_bundle_near(exe_dir: &Path) -> Option<PathBuf> {
     let candidates = [
         exe_dir.join("../Library/SystemExtensions").join(EXTENSION_BUNDLE_NAME),
-        exe_dir.join("../Library/SystemExtensions/NectarLinkCamera.systemextension"),
+        exe_dir.join("../Library/SystemExtensions/Orbimy ConnectCamera.systemextension"),
         exe_dir.join(EXTENSION_BUNDLE_NAME),
-        exe_dir.join("NectarLinkCamera.systemextension"),
+        exe_dir.join("Orbimy ConnectCamera.systemextension"),
     ];
     candidates.into_iter().find(|p| p.is_dir())
 }
@@ -144,7 +144,7 @@ fn set_status(text: impl Into<String>) {
 fn approval_message() -> String {
     tr!(
         "Webcam",
-        "Waiting for your approval: turn on NectarLink Webcam in System Settings › General › Login Items & Extensions › Camera Extensions."
+        "Waiting for your approval: turn on Orbimy Connect Webcam in System Settings › General › Login Items & Extensions › Camera Extensions."
     )
 }
 
@@ -191,15 +191,15 @@ fn describe_sysext_error(code: i32, text: &str) -> String {
     match code {
         2 => tr!(
             "Webcam",
-            "macOS didn't let this copy of NectarLink install the camera extension: its signature or provisioning profile doesn't allow system extensions."
+            "macOS didn't let this copy of Orbimy Connect install the camera extension: its signature or provisioning profile doesn't allow system extensions."
         ),
-        3 => tr!("Webcam", "Move NectarLink.app to the Applications folder, then try again."),
-        4 => tr!("Webcam", "The camera extension isn't inside this copy of NectarLink.app."),
+        3 => tr!("Webcam", "Move Orbimy Connect.app to the Applications folder, then try again."),
+        4 => tr!("Webcam", "The camera extension isn't inside this copy of Orbimy Connect.app."),
         8..=10 => tr!("Webcam", "macOS rejected the camera extension: %1", text),
         11 | 12 => tr!("Webcam", "The camera extension request was canceled."),
         13 => tr!(
             "Webcam",
-            "Allow NectarLink Webcam in System Settings › General › Login Items & Extensions › Camera Extensions, then try again."
+            "Allow Orbimy Connect Webcam in System Settings › General › Login Items & Extensions › Camera Extensions, then try again."
         ),
         _ if text.is_empty() => tr!("Webcam", "The camera extension request failed (%1).", code),
         _ => tr!("Webcam", "The camera extension request failed: %1", text),
@@ -233,7 +233,7 @@ fn request_extension(deactivate: bool) -> Result<(), String> {
         }
         SYSEXT_TIMEOUT => Err(tr!(
             "Webcam",
-            "The camera extension wasn't approved in time. Click Set up again, then turn on NectarLink Webcam in System Settings › General › Login Items & Extensions › Camera Extensions."
+            "The camera extension wasn't approved in time. Click Set up again, then turn on Orbimy Connect Webcam in System Settings › General › Login Items & Extensions › Camera Extensions."
         )),
         _ => {
             // SAFETY: the function wrote a NUL-terminated string into `text` on failure.
@@ -252,7 +252,7 @@ pub fn register_hklm() -> Result<(), String> {
     if extension_bundle_path().is_none() {
         return Err(tr!(
             "Webcam",
-            "This copy of NectarLink doesn't include the camera extension. Install NectarLink from its DMG into the Applications folder."
+            "This copy of Orbimy Connect doesn't include the camera extension. Install Orbimy Connect from its DMG into the Applications folder."
         ));
     }
     request_extension(false)
@@ -387,9 +387,9 @@ enabled\tactive\tteamID\tbundleID (version)\tname\t[state]
     fn find_extension_bundle_in_app_layout() {
         let root = std::env::temp_dir().join(format!("nl_vcam_bundle_test_{}", std::process::id()));
         let _ = std::fs::remove_dir_all(&root);
-        let macos_dir = root.join("NectarLink.app/Contents/MacOS");
+        let macos_dir = root.join("Orbimy Connect.app/Contents/MacOS");
         let sysx_dir =
-            root.join("NectarLink.app/Contents/Library/SystemExtensions").join(EXTENSION_BUNDLE_NAME);
+            root.join("Orbimy Connect.app/Contents/Library/SystemExtensions").join(EXTENSION_BUNDLE_NAME);
         std::fs::create_dir_all(&macos_dir).unwrap();
         std::fs::create_dir_all(&sysx_dir).unwrap();
 

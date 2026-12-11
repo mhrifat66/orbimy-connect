@@ -265,7 +265,7 @@ Item {
             page.searchQuery = "nectar island"
             verify(page.searchResults.some((r) => r.section === "general" && r.title === "Nectar Island"))
             page.searchQuery = "quit"
-            verify(page.searchResults.some((r) => r.section === "general" && r.title === "Quit NectarLink"))
+            verify(page.searchResults.some((r) => r.section === "general" && r.title === "Quit Orbimy Connect"))
             // Install on a phone has no rows, so its name finds the section itself.
             page.searchQuery = page.sectionTitle("install_phone")
             verify(page.searchResults.some((r) => r.section === "install_phone" && r.item === null),
@@ -578,7 +578,7 @@ Item {
             const row = page.findRow("clipboard", "passwords")
             verify(row !== null)
             compare(row.title, "Sync copied passwords")
-            // Quit NectarLink, at the foot of General.
+            // Quit Orbimy Connect, at the foot of General.
             verify(!page.sectionItem("general").loaded)
             const quit = page.quitRow()
             verify(quit !== null)

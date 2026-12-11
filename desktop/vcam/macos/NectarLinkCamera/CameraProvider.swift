@@ -325,7 +325,7 @@ final class NectarLinkProviderSource: NSObject, CMIOExtensionProviderSource {
     func providerProperties(forProperties properties: Set<CMIOExtensionProperty>) throws -> CMIOExtensionProviderProperties {
         let props = CMIOExtensionProviderProperties(dictionary: [:])
         if properties.contains(.providerManufacturer) {
-            props.manufacturer = "NectarLink"
+            props.manufacturer = "Orbimy Connect"
         }
         return props
     }

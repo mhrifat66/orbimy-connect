@@ -7,7 +7,7 @@
   1. Builds the release app (unless -SkipBuild).
   2. Stages it with the Qt libraries, plugins, QML modules and translations it
      uses (windeployqt), the Microsoft C++ runtime, and the license notices.
-  3. Packs the folder into target\package\Nectarlink-<version>-x64-setup.exe
+  3. Packs the folder into target\package\OrbimyConnect-<version>-x64-setup.exe
      with NSIS (unless -StageOnly).
 
   Needs Qt (qmake on PATH, or QT_ROOT_DIR / -QtRoot) and, for the
@@ -116,7 +116,7 @@ if (-not (Test-Path $vcamDll)) { throw "no release build at $vcamDll" }
 # Unlock with phone: the credential provider, registered only when turned on.
 $credprovDll = Join-Path $targetDir 'nectarlink_credprov.dll'
 if (-not (Test-Path $credprovDll)) { throw "no release build at $credprovDll" }
-# "Send with NectarLink" in File Explorer's menu, declared in the sparse package (#451).
+# "Send with Orbimy Connect" in File Explorer's menu, declared in the sparse package (#451).
 $shellMenuDll = Join-Path $targetDir 'nectarlink_shellmenu.dll'
 if (-not (Test-Path $shellMenuDll)) { throw "no release build at $shellMenuDll" }
 
@@ -338,7 +338,7 @@ Step "Installer ($Arch)"
 $makensis = (Get-Command makensis -ErrorAction SilentlyContinue).Source
 if (-not $makensis) { $makensis = Join-Path ${env:ProgramFiles(x86)} 'NSIS\makensis.exe' }
 if (-not (Test-Path $makensis)) { throw "NSIS (makensis) not found" }
-$out = Join-Path $package "Nectarlink-$version-$Arch-setup.exe"
+$out = Join-Path $package "OrbimyConnect-$version-$Arch-setup.exe"
 Invoke-Native "makensis" {
     & $makensis /V2 "/DVERSION=$numeric" "/DBUILD=$build" "/DDISPLAY_VERSION=$version" "/DARCH=$Arch" "/DSTAGE=$stage" `
         "/DICON=$($icon.FullName)" "/DOUTFILE=$out" (Join-Path $root 'desktop\installer\nectarlink.nsi')

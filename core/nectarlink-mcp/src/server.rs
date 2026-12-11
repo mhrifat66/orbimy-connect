@@ -189,14 +189,14 @@ fn dispatch_tools() -> Vec<Tool> {
     vec![
         make(
             "actions_search",
-            "Lists what you may do on the user's phone and PC through NectarLink. Start here.",
+            "Lists what you may do on the user's phone and PC through Orbimy Connect. Start here.",
             search,
             true,
         ),
         make("action_describe", "Shows one action's arguments.", describe, true),
         make(
             "action_run",
-            "Runs an action through NectarLink. Sensitive ones wait for the user to approve them.",
+            "Runs an action through Orbimy Connect. Sensitive ones wait for the user to approve them.",
             run,
             false,
         ),
@@ -261,7 +261,7 @@ impl ServerHandler for Server {
         _context: RequestContext<RoleServer>,
     ) -> Result<ReadResourceResponse, ErrorData> {
         let Some((action, args)) = resources::resolve(&request.uri) else {
-            return Err(ErrorData::resource_not_found("No such NectarLink resource.", None));
+            return Err(ErrorData::resource_not_found("No such Orbimy Connect resource.", None));
         };
         let reply = match (self.connect)() {
             Ok(c) => c.call(action, args).await.unwrap_or_else(|e| e),

@@ -393,9 +393,9 @@ fn render_qml(spec: &Spec) -> Result<String> {
         )?;
     }
     writeln!(out)?;
-    writeln!(out, "    // The NectarLink mark in one colour (desktop/app/src/mark.rs). PathIcon")?;
-    writeln!(out, "    // draws `markLarge` from 32 device pixels up: a gap sets the drop apart")?;
-    writeln!(out, "    // from the loops where there are enough pixels for it.")?;
+    writeln!(out, "    // The Orbimy Connect mark in one colour (desktop/app/src/mark.rs). PathIcon")?;
+    writeln!(out, "    // draws `markLarge` from 32 device pixels up, with finer strokes")?;
+    writeln!(out, "    // where there are enough pixels for them.")?;
     writeln!(
         out,
         "    readonly property string mark: \"{}\"",

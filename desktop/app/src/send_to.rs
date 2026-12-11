@@ -110,7 +110,7 @@ fn sync() {
             }
             #[cfg(windows)]
             if let Err(e) = crate::platform::send_menu::write(&desired) {
-                tracing::warn!(error = %e, "can't update Explorer's Send with NectarLink entry");
+                tracing::warn!(error = %e, "can't update Explorer's Send with Orbimy Connect entry");
             }
             match reconcile(&dir, &desired, &exe) {
                 Ok(()) => *lock(&APPLIED) = Some(desired),
@@ -131,7 +131,7 @@ fn sync() {
 pub fn remove_all() -> io::Result<()> {
     #[cfg(windows)]
     if let Err(e) = crate::platform::send_menu::clear() {
-        tracing::warn!(error = %e, "can't remove Explorer's Send with NectarLink entry");
+        tracing::warn!(error = %e, "can't remove Explorer's Send with Orbimy Connect entry");
     }
     let res = match (shortcut::send_to_dir(), std::env::current_exe()) {
         (Some(dir), Ok(exe)) => reconcile(&dir, &[], &exe),
@@ -166,8 +166,8 @@ fn reconcile(dir: &Path, desired: &[(DeviceId, String)], exe: &Path) -> io::Resu
                     .any(|(p, _)| p.file_name().is_some_and(|n| n.to_string_lossy().to_lowercase() == lower))
         };
         let candidate = std::iter::once(base.clone())
-            .chain(std::iter::once(format!("{base} (NectarLink)")))
-            .chain((2..).map(|n| format!("{base} (NectarLink {n})")))
+            .chain(std::iter::once(format!("{base} (Orbimy Connect)")))
+            .chain((2..).map(|n| format!("{base} (Orbimy Connect {n})")))
             .find(|c| !taken(c))
             .unwrap_or(base);
         planned.push((
@@ -175,7 +175,7 @@ fn reconcile(dir: &Path, desired: &[(DeviceId, String)], exe: &Path) -> io::Resu
             Shortcut {
                 target: exe.to_owned(),
                 arguments: format!("{ARG} {id}"),
-                description: tr!("SendTo", "Send to %1 with NectarLink", name),
+                description: tr!("SendTo", "Send to %1 with Orbimy Connect", name),
             },
         ));
     }
@@ -283,7 +283,7 @@ fn share(files: Vec<PathBuf>, url: Option<String>, text: Option<String>) {
         let Some((device_id, device_name)) = target else {
             failed(
                 &tr!("SendTo", "No phone paired"),
-                &tr!("SendTo", "Pair your phone in NectarLink to share with it."),
+                &tr!("SendTo", "Pair your phone in Orbimy Connect to share with it."),
             );
             return;
         };
@@ -313,7 +313,7 @@ fn share(files: Vec<PathBuf>, url: Option<String>, text: Option<String>) {
                             } else {
                                 tr!("SendTo", "Copied to your phone's clipboard.")
                             },
-                            attribution: "NectarLink".into(),
+                            attribution: "Orbimy Connect".into(),
                             icon: None,
                             image: None,
                             actions: Vec::new(),
@@ -437,7 +437,7 @@ fn send(device: String, paths: Vec<PathBuf>) {
             }
             Err(Error::Denied) => failed(
                 &tr!("SendTo", "Couldn't send to %1", name),
-                &tr!("SendTo", "Files are turned off for this device. Turn them on in NectarLink."),
+                &tr!("SendTo", "Files are turned off for this device. Turn them on in Orbimy Connect."),
             ),
             Err(e) => failed(&tr!("SendTo", "Couldn't send to %1", name), &describe(&e)),
         }
@@ -450,7 +450,7 @@ fn failed(title: &str, body: &str) {
         key: format!("failed-{title}"),
         title: title.into(),
         body: body.into(),
-        attribution: "NectarLink".into(),
+        attribution: "Orbimy Connect".into(),
         icon: None,
         image: None,
         actions: Vec::new(),
@@ -479,7 +479,7 @@ fn track(id: String, device_name: String) {
             key: id,
             title,
             body: tr!("SendTo", "%1 is offline. Will send when it's back.", device_name),
-            attribution: "NectarLink".into(),
+            attribution: "Orbimy Connect".into(),
             icon: None,
             image: None,
             actions: vec![(ACTION_CANCEL.into(), tr!("SendTo", "Cancel"))],
@@ -509,7 +509,7 @@ fn update(map: &mut HashMap<String, Tracked>, transfer: &Transfer) {
         key: transfer.id.clone(),
         title,
         body,
-        attribution: "NectarLink".into(),
+        attribution: "Orbimy Connect".into(),
         icon: None,
         image: None,
         actions: Vec::new(),
@@ -638,11 +638,11 @@ mod tests {
         reconcile(dir.path(), &[(a, "Pixel".into()), (b, "Tab".into()), (c, "Pixel".into())], &exe).unwrap();
         assert_eq!(
             names(dir.path()),
-            ["Pixel (NectarLink).lnk", "Pixel.lnk", "Tab (NectarLink).lnk", "Tab.lnk"]
+            ["Pixel (Orbimy Connect).lnk", "Pixel.lnk", "Tab (Orbimy Connect).lnk", "Tab.lnk"]
         );
         assert_eq!(shortcut::arguments(&dir.path().join("Pixel.lnk")).unwrap(), format!("{ARG} {a}"));
         assert_eq!(
-            shortcut::arguments(&dir.path().join("Pixel (NectarLink).lnk")).unwrap(),
+            shortcut::arguments(&dir.path().join("Pixel (Orbimy Connect).lnk")).unwrap(),
             format!("{ARG} {c}")
         );
 

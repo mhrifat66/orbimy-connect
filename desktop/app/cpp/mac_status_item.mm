@@ -49,7 +49,7 @@ NSMenu *gMenu = nil;
 NLStatusItemTarget *gTarget = nil;
 // The idle icon: NectarLink's, in colour or as a template glyph.
 NSImage *gIcon = nil;
-NSString *gTooltip = @"NectarLink";
+NSString *gTooltip = @"Orbimy Connect";
 // What's live (Rust's menu_bar_island::Look) and its tooltip.
 int32_t gGlyph = GlyphApp;
 NSString *gFull = @"";

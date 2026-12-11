@@ -335,7 +335,7 @@ fn hook_thread(ready: mpsc::SyncSender<Option<u32>>) {
 /// under the cursor, it also says what the cursor looks like there: nothing,
 /// while it's hidden (#1329).
 fn create_catcher() -> Option<HWND> {
-    let class_name = w!("NectarLinkScrollCatcher");
+    let class_name = w!("Orbimy ConnectScrollCatcher");
     // SAFETY: the running executable's own module handle.
     let hinstance = unsafe { GetModuleHandleW(None) }.ok()?;
     let wc = WNDCLASSEXW {
@@ -355,7 +355,7 @@ fn create_catcher() -> Option<HWND> {
         CreateWindowExW(
             WS_EX_TOPMOST | WS_EX_TOOLWINDOW | WS_EX_NOACTIVATE | WS_EX_LAYERED,
             class_name,
-            w!("NectarLink"),
+            w!("Orbimy Connect"),
             WS_POPUP,
             0,
             0,
@@ -1276,7 +1276,7 @@ mod tests {
         assert_eq!(
             process,
             unsafe { GetCurrentProcessId() },
-            "the window under the held cursor is NectarLink's"
+            "the window under the held cursor is Orbimy Connect's"
         );
         assert_eq!(under, CATCHER.load(Ordering::Acquire));
 

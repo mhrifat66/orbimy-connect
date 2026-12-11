@@ -558,7 +558,7 @@ pub fn register_hklm() -> Result<(), SetupError> {
     crate::platform::vcam::create_and_set(
         HKEY_LOCAL_MACHINE,
         &class,
-        &[(None, "NectarLink unlock with phone"), (Some(PUBLIC_KEY_VALUE), &public)],
+        &[(None, "Orbimy Connect unlock with phone"), (Some(PUBLIC_KEY_VALUE), &public)],
     )
     .map_err(registry)?;
     crate::platform::vcam::create_and_set(
@@ -570,7 +570,7 @@ pub fn register_hklm() -> Result<(), SetupError> {
     crate::platform::vcam::create_and_set(
         HKEY_LOCAL_MACHINE,
         &format!(r"{PROVIDERS}\{CLSID_TEXT}"),
-        &[(None, "NectarLink")],
+        &[(None, "Orbimy Connect")],
     )
     .map_err(registry)
 }
@@ -1380,7 +1380,7 @@ fn forget_rejected(user: &str) {
                     "Unlock",
                     "Windows didn't accept the password saved for it, so it was probably changed. Set it up again under Unlock this PC with the phone."
                 ),
-                attribution: "NectarLink".into(),
+                attribution: "Orbimy Connect".into(),
                 icon: None,
                 image: None,
                 actions: Vec::new(),
