@@ -1,3 +1,17 @@
+# Orbimy Connect
+
+**Orbimy Connect** is a personal fork of [NectarLink](https://github.com/thtbee/nectarlink),
+rebranded for private, personal use: my Android phone and my Windows PC, always
+connected over the same Wi-Fi — clipboard (phone → PC), files, notifications,
+calls, screen mirroring and phone apps in windows. Not a commercial product.
+
+All credit for the original work goes to the NectarLink project and its
+contributors. This fork keeps the original licenses intact: apps are
+GPL-3.0-or-later, the core is MPL-2.0. See [LICENSE](LICENSE) for details.
+The upstream README follows below.
+
+---
+
 <div align="center">
 
 <img src="assets/brand/icon.svg" alt="" width="96" height="96">
