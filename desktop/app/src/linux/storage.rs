@@ -430,7 +430,7 @@ pub fn format_file_uri(path: &Path) -> String {
 pub fn format_gtk_bookmark_line(mount_path: &Path, device_name: &str) -> String {
     let uri = format_file_uri(mount_path);
     let label = sanitize_folder_name(device_name);
-    format!("{uri} {label} (NectarLink)")
+    format!("{uri} {label} (Orbimy Connect)")
 }
 
 /// Upserts a NectarLink device bookmark line in the contents of `~/.config/gtk-3.0/bookmarks`.
@@ -491,7 +491,7 @@ fn escape_xml(s: &str) -> String {
 pub fn upsert_xbel_bookmarks_content(existing: &str, mount_path: &Path, device_name: &str) -> String {
     let cleaned = remove_xbel_bookmarks_content(existing, mount_path);
     let uri = escape_xml(&format_file_uri(mount_path));
-    let label = escape_xml(&format!("{} (NectarLink)", sanitize_folder_name(device_name)));
+    let label = escape_xml(&format!("{} (Orbimy Connect)", sanitize_folder_name(device_name)));
     let entry = format!(
         " <bookmark href=\"{uri}\" id=\"nectarlink\"><title>{label}</title><info><metadata owner=\"http://freedesktop.org\"><bookmark:icon name=\"smartphone\"/></metadata></info></bookmark>"
     );
@@ -2185,7 +2185,7 @@ pub fn unregister_all() {
         let filtered: Vec<&str> = existing
             .lines()
             .map(str::trim_end)
-            .filter(|line| !line.is_empty() && !line.ends_with(" (NectarLink)"))
+            .filter(|line| !line.is_empty() && !line.ends_with(" (Orbimy Connect)"))
             .collect();
         let updated = if filtered.is_empty() { String::new() } else { format!("{}\n", filtered.join("\n")) };
         let _ = fs::write(&bookmarks_file, updated);
@@ -2194,7 +2194,7 @@ pub fn unregister_all() {
         && let Ok(existing) = fs::read_to_string(&xbel_file)
     {
         let updated = remove_xbel_blocks_matching(&existing, |b| {
-            b.contains("id=\"nectarlink\"") || b.contains("(NectarLink)</title>")
+            b.contains("id=\"nectarlink\"") || b.contains("(Orbimy Connect)</title>")
         });
         let _ = fs::write(&xbel_file, updated);
     }
@@ -2223,7 +2223,7 @@ mod tests {
     fn gtk_bookmark_formatting_upsert_and_removal_preserve_unrelated_entries() {
         let mount = Path::new("/home/alice/Nectarlink/Pixel 9 Pro");
         let line = format_gtk_bookmark_line(mount, "Pixel 9 Pro");
-        assert_eq!(line, "file:///home/alice/Nectarlink/Pixel%209%20Pro Pixel 9 Pro (NectarLink)");
+        assert_eq!(line, "file:///home/alice/Nectarlink/Pixel%209%20Pro Pixel 9 Pro (Orbimy Connect)");
 
         let initial = "file:///home/alice/Documents Documents\nfile:///home/alice/Downloads Downloads\n";
         let with_phone = upsert_gtk_bookmarks_content(initial, mount, "Pixel 9 Pro");
@@ -2240,7 +2240,7 @@ mod tests {
                 .count(),
             1
         );
-        assert!(updated_phone.contains("Pixel 9 Pro Renamed (NectarLink)"));
+        assert!(updated_phone.contains("Pixel 9 Pro Renamed (Orbimy Connect)"));
 
         let cleaned = remove_gtk_bookmarks_content(&updated_phone, mount);
         assert_eq!(cleaned, initial);
@@ -2296,7 +2296,7 @@ mod tests {
                       portal /run/user/1000/doc fuse.portal rw 0 0\n";
         assert!(is_listed_mount(mounts, Path::new("/home/bee/Nectarlink/Pixel 9")));
         assert!(!is_listed_mount(mounts, Path::new("/home/bee/Nectarlink/Galaxy")));
-        assert!(!is_listed_mount(mounts, Path::new("/run/user/1000/doc")), "only NectarLink's own mounts");
+        assert!(!is_listed_mount(mounts, Path::new("/run/user/1000/doc")), "only Orbimy Connect's own mounts");
     }
 
     fn test_spool_dir(name: &str) -> PathBuf {

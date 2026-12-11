@@ -37,8 +37,8 @@ pub mod qobject {
         #[qml_singleton]
         /// "bloom", "hive", "glass", "graphite" or "fluent".
         #[qproperty(QString, theme)]
-        /// Bloom colors: "wallpaper", or a preset: "honey", "sage", "lavender"
-        /// or "ocean".
+        /// Bloom colors: "wallpaper", or a preset: "orbimy", "honey", "sage",
+        /// "lavender" or "ocean".
         #[qproperty(QString, seed)]
         /// "system", "light" or "dark".
         #[qproperty(QString, color_mode)]
@@ -207,7 +207,7 @@ pub mod qobject {
         #[qproperty(QString, system_font, cxx_name = "systemFont")]
         /// Folder where voice recordings from phones are saved.
         #[qproperty(QString, recordings_folder)]
-        /// Whether `recordings_folder` is the default (`Documents\Nectarlink Recordings`).
+        /// Whether `recordings_folder` is the default (`Documents\OrbimyConnect Recordings`).
         #[qproperty(bool, recordings_folder_is_default)]
         /// "m4a", "mp3", "wav" or "flac".
         #[qproperty(QString, recordings_format)]
@@ -449,7 +449,7 @@ pub mod qobject {
         /// Sets the folder where voice recordings are saved (from a `file:` URL or path).
         #[qinvokable]
         fn choose_recordings_folder(self: Pin<&mut Preferences>, url: &QString);
-        /// Resets the recordings folder to `Documents\Nectarlink Recordings`.
+        /// Resets the recordings folder to `Documents\OrbimyConnect Recordings`.
         #[qinvokable]
         fn reset_recordings_folder(self: Pin<&mut Preferences>);
         /// Rings this PC with a sound file (from a `file:` URL or path).

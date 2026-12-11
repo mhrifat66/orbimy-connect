@@ -217,7 +217,7 @@ fn show(device: DeviceId, photo: &Photo) {
         key: format!("{device} {}", photo.id),
         title: if photo.screenshot { tr!("Photos", "New screenshot") } else { tr!("Photos", "New photo") },
         body: tr!("Photos", "From %1", name),
-        attribution: "NectarLink".into(),
+        attribution: "Orbimy Connect".into(),
         icon: None,
         image: preview,
         actions: vec![
@@ -2313,7 +2313,7 @@ pub fn move_items(ids: Vec<String>, phone: DeviceId) -> bool {
     } else {
         show_message(tr!(
             "Photos",
-            "Update NectarLink on the phone to move originals. You can still save a copy."
+            "Update Orbimy Connect on the phone to move originals. You can still save a copy."
         ));
         return false;
     }
@@ -2618,7 +2618,7 @@ pub fn share_items(ids: Vec<String>) {
 /// Where shared files wait for the app picked in the sheet to read them. Emptied
 /// by the next share and when the app quits.
 pub(crate) fn share_dir() -> PathBuf {
-    std::env::temp_dir().join("NectarLink-share")
+    std::env::temp_dir().join("Orbimy Connect-share")
 }
 
 pub fn clear_shared_files() {

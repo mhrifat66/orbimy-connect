@@ -488,7 +488,7 @@ pub fn check_now(told: bool) -> Option<String> {
             if new {
                 announce(&update);
             }
-            Some(tr!("Updater", "NectarLink %1 is available.", update.title()))
+            Some(tr!("Updater", "Orbimy Connect %1 is available.", update.title()))
         }
         Ok(None) => {
             mark_checked();
@@ -497,7 +497,7 @@ pub fn check_now(told: bool) -> Option<String> {
             if found().take().is_some() {
                 core_host::host().hub.update(|_| Changes::UPDATE);
             }
-            told.then(|| tr!("Updater", "NectarLink is up to date."))
+            told.then(|| tr!("Updater", "Orbimy Connect is up to date."))
         }
         Err(e) => {
             tracing::info!(error = %e, "couldn't check for updates");
@@ -533,9 +533,9 @@ fn announce(update: &Update) {
     toast::show(toast::Toast {
         device: TOAST_GROUP.into(),
         key: update.version.clone(),
-        title: tr!("Updater", "NectarLink %1 is available", update.title()),
+        title: tr!("Updater", "Orbimy Connect %1 is available", update.title()),
         body: tr!("Updater", "Update now, or later from Settings."),
-        attribution: "NectarLink".into(),
+        attribution: "Orbimy Connect".into(),
         icon: None,
         image: None,
         actions: vec![(ACTION_UPDATE.into(), tr!("Updater", "Update"))],
@@ -1697,7 +1697,7 @@ fn strip_deleted(exe: std::path::PathBuf) -> std::path::PathBuf {
 fn relaunch_after_install(exe: &Path, version: &str) -> Result<(), String> {
     spawn_relauncher(exe, version, true).map_err(|e| {
         tracing::warn!(error = e, "installed, but can't start the new version");
-        tr!("Updater", "The update is installed. Restart NectarLink to use it.")
+        tr!("Updater", "The update is installed. Restart Orbimy Connect to use it.")
     })
 }
 
@@ -1873,7 +1873,7 @@ pub fn announce_update(previous: String, shown: bool) {
     tracing::info!(from = previous, to = current, "updated");
     after_start(
         shown,
-        tr!("Updater", "NectarLink is updated to %1", current),
+        tr!("Updater", "Orbimy Connect is updated to %1", current),
         tr!("Updater", "Your phone reconnects on its own."),
     );
 }
@@ -1885,7 +1885,7 @@ pub fn announce_update_failed(shown: bool) {
     after_start(
         shown,
         tr!("Updater", "The update didn't install"),
-        tr!("Updater", "NectarLink is still on the version you had. Try again from Settings."),
+        tr!("Updater", "Orbimy Connect is still on the version you had. Try again from Settings."),
     );
 }
 
@@ -1901,7 +1901,7 @@ fn after_start(shown: bool, title: String, body: String) {
             key: "updated".into(),
             title,
             body,
-            attribution: "NectarLink".into(),
+            attribution: "Orbimy Connect".into(),
             icon: None,
             image: None,
             actions: Vec::new(),

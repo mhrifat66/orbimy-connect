@@ -593,7 +593,7 @@ Window {
     }
 
     // ---- In the menu bar (macOS) ----
-    // Like the Mac's own Live Activities: NectarLink's menu bar item shows
+    // Like the Mac's own Live Activities: Orbimy Connect's menu bar item shows
     // what's live (a call's time, a transfer's percentage, a badge for media),
     // and this window is the card that opens under it, from a click on the
     // item, or by itself while a call rings and the item can be seen. The
@@ -1047,7 +1047,7 @@ Window {
         }
         if (mode === "notification") {
             if (NotificationList.latestApp.length === 0)
-                return qsTr("Click to view in NectarLink")
+                return qsTr("Click to view in Orbimy Connect")
             return NotificationList.alertCount > 1
                 ? qsTr("%1 · %n notification(s)", "", NotificationList.alertCount).arg(NotificationList.latestApp)
                 : NotificationList.latestApp
@@ -1241,7 +1241,7 @@ Window {
             }
 
             // Right-click: a native menu (a QML one would be clipped by this
-            // small window), with Quit NectarLink last (#814).
+            // small window), with Quit Orbimy Connect last (#814).
             TapHandler {
                 acceptedButtons: Qt.RightButton
                 gesturePolicy: TapHandler.ReleaseWithinBounds

@@ -713,7 +713,7 @@ impl LocalSendState {
                 tracing::info!(
                     port = configured_port,
                     error = %e,
-                    "LocalSend TCP port is in use by another app; NectarLink will still discover and send to LocalSend peers"
+                    "LocalSend TCP port is in use by another app; Orbimy Connect will still discover and send to LocalSend peers"
                 );
                 None
             }
@@ -1007,7 +1007,7 @@ fn build_our_multicast_dto(shared: &Shared, port: u16, announce: bool) -> Multic
     MulticastDto {
         alias: device.name,
         version: LOCALSEND_PROTOCOL_VERSION.into(),
-        device_model: device.model.or_else(|| Some("NectarLink".into())),
+        device_model: device.model.or_else(|| Some("Orbimy Connect".into())),
         device_type: Some(device_kind_str(device.kind).into()),
         fingerprint: shared.localsend.identity.fingerprint.clone(),
         port,
@@ -1024,7 +1024,7 @@ fn build_our_info_dto(shared: &Shared) -> InfoDto {
     InfoDto {
         alias: device.name,
         version: LOCALSEND_PROTOCOL_VERSION.into(),
-        device_model: device.model.or_else(|| Some("NectarLink".into())),
+        device_model: device.model.or_else(|| Some("Orbimy Connect".into())),
         device_type: Some(device_kind_str(device.kind).into()),
         fingerprint: shared.localsend.identity.fingerprint.clone(),
         port: Some(port),

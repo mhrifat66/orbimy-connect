@@ -1193,7 +1193,7 @@ fn start_phone_camera(device: Option<DeviceId>, before: Option<RemoteStop>) {
                 }
                 Error::Unsupported => tr!(
                     "Webcam",
-                    "This phone's app doesn't support Webcam yet. Update NectarLink on the phone."
+                    "This phone's app doesn't support Webcam yet. Update Orbimy Connect on the phone."
                 ),
                 Error::Offline | Error::NotPaired => tr!("Webcam", "The phone isn't connected."),
                 e => describe(&e),
@@ -1280,7 +1280,7 @@ fn start_phone_screen(device: Option<DeviceId>, before: Option<RemoteStop>) {
                     crate::bridge::app::needs_network()
                 }
                 Error::Unsupported => {
-                    tr!("Webcam", "This phone can't share its screen. Update NectarLink on the phone.")
+                    tr!("Webcam", "This phone can't share its screen. Update Orbimy Connect on the phone.")
                 }
                 Error::Offline | Error::NotPaired => tr!("Webcam", "The phone isn't connected."),
                 e => describe(&e),

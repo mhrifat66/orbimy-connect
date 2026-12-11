@@ -602,7 +602,7 @@ object Elevated {
 
         override fun getPrivateKey() = key.privateKey
         override fun getCertificate() = key.certificate
-        override fun getDeviceName() = "Nectarlink"
+        override fun getDeviceName() = "Orbimy Connect"
     }
 
     // ---- Pairing ----

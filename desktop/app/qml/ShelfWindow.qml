@@ -17,7 +17,7 @@ Window {
     LayoutMirroring.childrenInherit: true
     objectName: "nectarShelf"
 
-    title: qsTr("NectarLink Shelf")
+    title: qsTr("Orbimy Connect Shelf")
     flags: Qt.Tool | Qt.FramelessWindowHint | Qt.WindowStaysOnTopHint
         | (noActivate ? Qt.WindowDoesNotAcceptFocus : 0)
     color: "transparent"

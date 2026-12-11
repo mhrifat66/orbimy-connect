@@ -109,7 +109,7 @@ Window {
     // Recording and a dark phone screen show in the title, where they cover
     // nothing of the app (#340).
     title: [info.app ? qsTr("%1 · %2").arg(info.title).arg(deviceName)
-                     : deviceName.length > 0 ? qsTr("%1 · NectarLink").arg(deviceName) : qsTr("Phone screen · NectarLink"),
+                     : deviceName.length > 0 ? qsTr("%1 · Orbimy Connect").arg(deviceName) : qsTr("Phone screen · Orbimy Connect"),
             info.recording === true ? qsTr("Recording") : "",
             info.screenOff === true ? qsTr("Phone screen off") : ""].filter(t => t.length > 0).join(" · ")
     color: "black"
@@ -2062,9 +2062,9 @@ Window {
             color: "white"
             text: win.inputBlocked
                 ? (win.deviceName.length > 0
-                    ? qsTr("%1 runs on HarmonyOS, which doesn't let NectarLink control its screen. You can still view it.").arg(win.deviceName)
-                    : qsTr("This phone runs on HarmonyOS, which doesn't let NectarLink control its screen. You can still view it."))
-                : qsTr("To control the phone, turn on Control from your PC in NectarLink's settings on the phone.")
+                    ? qsTr("%1 runs on HarmonyOS, which doesn't let Orbimy Connect control its screen. You can still view it.").arg(win.deviceName)
+                    : qsTr("This phone runs on HarmonyOS, which doesn't let Orbimy Connect control its screen. You can still view it."))
+                : qsTr("To control the phone, turn on Control from your PC in Orbimy Connect's settings on the phone.")
         }
         Button {
             id: notifyPhoneBtn

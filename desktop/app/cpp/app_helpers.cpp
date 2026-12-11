@@ -3064,7 +3064,7 @@ void mac_install_app_menu(rust::Str quit_label)
     // into the app menu, keeps About, Services, Hide and Hide Others there,
     // and hides this menu once it's empty.
     auto *bar = new QMenuBar(nullptr);
-    QMenu *menu = bar->addMenu(QStringLiteral("NectarLink"));
+    QMenu *menu = bar->addMenu(QStringLiteral("Orbimy Connect"));
     QAction *quit = menu->addAction(quitStr);
     quit->setMenuRole(QAction::QuitRole);
     quit->setShortcut(QKeySequence::Quit);
