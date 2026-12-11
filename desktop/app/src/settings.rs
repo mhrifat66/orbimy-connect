@@ -1861,7 +1861,7 @@ impl ShelfControls {
 pub struct Settings {
     pub theme: Theme,
     /// Bloom colors: "wallpaper" (from the desktop wallpaper) or a preset,
-    /// e.g. "honey" (see docs/design/tokens.json).
+    /// e.g. "orbimy" (see docs/design/tokens.json).
     #[serde(alias = "accent")]
     pub seed: String,
     #[serde(alias = "color_mode")]
@@ -2164,7 +2164,7 @@ pub struct Settings {
     /// doesn't.
     #[serde(skip_serializing_if = "Option::is_none", alias = "start_with_windows")]
     pub start_with_windows: Option<bool>,
-    /// Where voice recordings from phones are saved (`None` = `Documents\Nectarlink Recordings`).
+    /// Where voice recordings from phones are saved (`None` = `Documents\OrbimyConnect Recordings`).
     #[serde(skip_serializing_if = "Option::is_none", alias = "recordings_folder")]
     pub recordings_folder: Option<PathBuf>,
     /// Output format for saved voice recordings (`m4a`, `mp3`, `wav`, or `flac`).
@@ -2504,7 +2504,7 @@ impl Default for Settings {
     fn default() -> Self {
         Settings {
             theme: Theme::default(),
-            seed: "wallpaper".into(),
+            seed: "orbimy".into(),
             color_mode: ColorMode::default(),
             amoled: false,
             backdrop: true,
@@ -3584,7 +3584,7 @@ mod tests {
         fs::write(dir.path().join(FILE_NAME), r#"{ "theme": "graphite" }"#).unwrap();
         let loaded = Settings::load(dir.path());
         assert_eq!(loaded.theme, Theme::Graphite);
-        assert_eq!(loaded.seed, "wallpaper");
+        assert_eq!(loaded.seed, "orbimy");
 
         fs::write(dir.path().join(FILE_NAME), "{ not json").unwrap();
         assert_eq!(Settings::load(dir.path()), Settings::default());
@@ -4457,7 +4457,7 @@ mod tests {
 
     #[test]
     fn received_files_go_to_the_default_until_a_folder_is_chosen() {
-        let default = PathBuf::from("Downloads").join("Nectarlink");
+        let default = PathBuf::from("Downloads").join("OrbimyConnect");
         assert_eq!(pick_received_folder(None, default.clone()), (default.clone(), false));
         assert_eq!(
             pick_received_folder(Some(Path::new("")), default.clone()),
